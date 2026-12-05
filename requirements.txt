@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision>=0.15
+transformers>=4.38  # only for ViT backbones
+numpy
+scipy
+scikit-learn
+pillow
+tqdm
+opencv-python-headless  # only for tools/cedar_white_background.py

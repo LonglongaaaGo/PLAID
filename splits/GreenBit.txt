@@ -1,0 +1,3320 @@
+002_0/train/good/002_0_5.png
+002_0/train/good/002_0_6.png
+002_0/train/good/002_0_7.png
+002_0/train/good/002_0_8.png
+002_0/train/good/002_0_9.png
+002_0/train/forge/002_0_5_Ecoflex 00-50.png
+002_0/train/forge/002_0_5_Gelatine.png
+002_0/train/forge/002_0_5_Latex.png
+002_0/train/forge/002_0_5_WoodGlue.png
+002_0/train/forge/002_0_9_Ecoflex 00-50.png
+002_0/train/forge/002_0_9_Gelatine.png
+002_0/train/forge/002_0_9_Latex.png
+002_0/train/forge/002_0_9_WoodGlue.png
+002_0/test/good/002_0_0.png
+002_0/test/good/002_0_1.png
+002_0/test/good/002_0_2.png
+002_0/test/good/002_0_3.png
+002_0/test/good/002_0_4.png
+002_0/test/forge/002_0_0_Ecoflex 00-50.png
+002_0/test/forge/002_0_0_Gelatine.png
+002_0/test/forge/002_0_0_Latex.png
+002_0/test/forge/002_0_0_WoodGlue.png
+002_0/test/forge/002_0_4_Ecoflex 00-50.png
+002_0/test/forge/002_0_4_Gelatine.png
+002_0/test/forge/002_0_4_Latex.png
+002_0/test/forge/002_0_4_WoodGlue.png
+002_1/train/good/002_1_5.png
+002_1/train/good/002_1_6.png
+002_1/train/good/002_1_7.png
+002_1/train/good/002_1_8.png
+002_1/train/good/002_1_9.png
+002_1/train/forge/002_1_5_Ecoflex 00-50.png
+002_1/train/forge/002_1_5_Gelatine.png
+002_1/train/forge/002_1_5_Latex.png
+002_1/train/forge/002_1_5_WoodGlue.png
+002_1/train/forge/002_1_9_Ecoflex 00-50.png
+002_1/train/forge/002_1_9_Gelatine.png
+002_1/train/forge/002_1_9_Latex.png
+002_1/train/forge/002_1_9_WoodGlue.png
+002_1/test/good/002_1_0.png
+002_1/test/good/002_1_1.png
+002_1/test/good/002_1_2.png
+002_1/test/good/002_1_3.png
+002_1/test/good/002_1_4.png
+002_1/test/forge/002_1_0_Ecoflex 00-50.png
+002_1/test/forge/002_1_0_Gelatine.png
+002_1/test/forge/002_1_0_Latex.png
+002_1/test/forge/002_1_0_WoodGlue.png
+002_1/test/forge/002_1_4_Ecoflex 00-50.png
+002_1/test/forge/002_1_4_Gelatine.png
+002_1/test/forge/002_1_4_Latex.png
+002_1/test/forge/002_1_4_WoodGlue.png
+002_2/train/good/002_2_5.png
+002_2/train/good/002_2_6.png
+002_2/train/good/002_2_7.png
+002_2/train/good/002_2_8.png
+002_2/train/good/002_2_9.png
+002_2/train/forge/002_2_5_Ecoflex 00-50.png
+002_2/train/forge/002_2_5_Gelatine.png
+002_2/train/forge/002_2_5_Latex.png
+002_2/train/forge/002_2_5_WoodGlue.png
+002_2/train/forge/002_2_9_Ecoflex 00-50.png
+002_2/train/forge/002_2_9_Gelatine.png
+002_2/train/forge/002_2_9_Latex.png
+002_2/train/forge/002_2_9_WoodGlue.png
+002_2/test/good/002_2_0.png
+002_2/test/good/002_2_1.png
+002_2/test/good/002_2_2.png
+002_2/test/good/002_2_3.png
+002_2/test/good/002_2_4.png
+002_2/test/forge/002_2_0_Ecoflex 00-50.png
+002_2/test/forge/002_2_0_Gelatine.png
+002_2/test/forge/002_2_0_Latex.png
+002_2/test/forge/002_2_0_WoodGlue.png
+002_2/test/forge/002_2_4_Ecoflex 00-50.png
+002_2/test/forge/002_2_4_Gelatine.png
+002_2/test/forge/002_2_4_Latex.png
+002_2/test/forge/002_2_4_WoodGlue.png
+002_3/train/good/002_3_5.png
+002_3/train/good/002_3_6.png
+002_3/train/good/002_3_7.png
+002_3/train/good/002_3_8.png
+002_3/train/good/002_3_9.png
+002_3/train/forge/002_3_5_Ecoflex 00-50.png
+002_3/train/forge/002_3_5_Gelatine.png
+002_3/train/forge/002_3_5_Latex.png
+002_3/train/forge/002_3_5_WoodGlue.png
+002_3/train/forge/002_3_9_Ecoflex 00-50.png
+002_3/train/forge/002_3_9_Gelatine.png
+002_3/train/forge/002_3_9_Latex.png
+002_3/train/forge/002_3_9_WoodGlue.png
+002_3/test/good/002_3_0.png
+002_3/test/good/002_3_1.png
+002_3/test/good/002_3_2.png
+002_3/test/good/002_3_3.png
+002_3/test/good/002_3_4.png
+002_3/test/forge/002_3_0_Ecoflex 00-50.png
+002_3/test/forge/002_3_0_Gelatine.png
+002_3/test/forge/002_3_0_Latex.png
+002_3/test/forge/002_3_0_WoodGlue.png
+002_3/test/forge/002_3_4_Ecoflex 00-50.png
+002_3/test/forge/002_3_4_Gelatine.png
+002_3/test/forge/002_3_4_Latex.png
+002_3/test/forge/002_3_4_WoodGlue.png
+002_4/train/good/002_4_5.png
+002_4/train/good/002_4_6.png
+002_4/train/good/002_4_7.png
+002_4/train/good/002_4_8.png
+002_4/train/good/002_4_9.png
+002_4/train/forge/002_4_5_Ecoflex 00-50.png
+002_4/train/forge/002_4_5_Gelatine.png
+002_4/train/forge/002_4_5_Latex.png
+002_4/train/forge/002_4_5_WoodGlue.png
+002_4/train/forge/002_4_9_Ecoflex 00-50.png
+002_4/train/forge/002_4_9_Gelatine.png
+002_4/train/forge/002_4_9_Latex.png
+002_4/train/forge/002_4_9_WoodGlue.png
+002_4/test/good/002_4_0.png
+002_4/test/good/002_4_1.png
+002_4/test/good/002_4_2.png
+002_4/test/good/002_4_3.png
+002_4/test/good/002_4_4.png
+002_4/test/forge/002_4_0_Ecoflex 00-50.png
+002_4/test/forge/002_4_0_Gelatine.png
+002_4/test/forge/002_4_0_Latex.png
+002_4/test/forge/002_4_0_WoodGlue.png
+002_4/test/forge/002_4_4_Ecoflex 00-50.png
+002_4/test/forge/002_4_4_Gelatine.png
+002_4/test/forge/002_4_4_Latex.png
+002_4/test/forge/002_4_4_WoodGlue.png
+002_5/train/good/002_5_5.png
+002_5/train/good/002_5_6.png
+002_5/train/good/002_5_7.png
+002_5/train/good/002_5_8.png
+002_5/train/good/002_5_9.png
+002_5/train/forge/002_5_5_Ecoflex 00-50.png
+002_5/train/forge/002_5_5_Gelatine.png
+002_5/train/forge/002_5_5_Latex.png
+002_5/train/forge/002_5_5_WoodGlue.png
+002_5/train/forge/002_5_9_Ecoflex 00-50.png
+002_5/train/forge/002_5_9_Gelatine.png
+002_5/train/forge/002_5_9_Latex.png
+002_5/train/forge/002_5_9_WoodGlue.png
+002_5/test/good/002_5_0.png
+002_5/test/good/002_5_1.png
+002_5/test/good/002_5_2.png
+002_5/test/good/002_5_3.png
+002_5/test/good/002_5_4.png
+002_5/test/forge/002_5_0_Ecoflex 00-50.png
+002_5/test/forge/002_5_0_Gelatine.png
+002_5/test/forge/002_5_0_Latex.png
+002_5/test/forge/002_5_0_WoodGlue.png
+002_5/test/forge/002_5_4_Ecoflex 00-50.png
+002_5/test/forge/002_5_4_Gelatine.png
+002_5/test/forge/002_5_4_Latex.png
+002_5/test/forge/002_5_4_WoodGlue.png
+002_6/train/good/002_6_5.png
+002_6/train/good/002_6_6.png
+002_6/train/good/002_6_7.png
+002_6/train/good/002_6_8.png
+002_6/train/good/002_6_9.png
+002_6/train/forge/002_6_5_Ecoflex 00-50.png
+002_6/train/forge/002_6_5_Gelatine.png
+002_6/train/forge/002_6_5_Latex.png
+002_6/train/forge/002_6_5_WoodGlue.png
+002_6/train/forge/002_6_9_Ecoflex 00-50.png
+002_6/train/forge/002_6_9_Gelatine.png
+002_6/train/forge/002_6_9_Latex.png
+002_6/train/forge/002_6_9_WoodGlue.png
+002_6/test/good/002_6_0.png
+002_6/test/good/002_6_1.png
+002_6/test/good/002_6_2.png
+002_6/test/good/002_6_3.png
+002_6/test/good/002_6_4.png
+002_6/test/forge/002_6_0_Ecoflex 00-50.png
+002_6/test/forge/002_6_0_Gelatine.png
+002_6/test/forge/002_6_0_Latex.png
+002_6/test/forge/002_6_0_WoodGlue.png
+002_6/test/forge/002_6_4_Ecoflex 00-50.png
+002_6/test/forge/002_6_4_Gelatine.png
+002_6/test/forge/002_6_4_Latex.png
+002_6/test/forge/002_6_4_WoodGlue.png
+002_7/train/good/002_7_5.png
+002_7/train/good/002_7_6.png
+002_7/train/good/002_7_7.png
+002_7/train/good/002_7_8.png
+002_7/train/good/002_7_9.png
+002_7/train/forge/002_7_5_Ecoflex 00-50.png
+002_7/train/forge/002_7_5_Gelatine.png
+002_7/train/forge/002_7_5_Latex.png
+002_7/train/forge/002_7_5_WoodGlue.png
+002_7/train/forge/002_7_9_Ecoflex 00-50.png
+002_7/train/forge/002_7_9_Gelatine.png
+002_7/train/forge/002_7_9_Latex.png
+002_7/train/forge/002_7_9_WoodGlue.png
+002_7/test/good/002_7_0.png
+002_7/test/good/002_7_1.png
+002_7/test/good/002_7_2.png
+002_7/test/good/002_7_3.png
+002_7/test/good/002_7_4.png
+002_7/test/forge/002_7_0_Ecoflex 00-50.png
+002_7/test/forge/002_7_0_Gelatine.png
+002_7/test/forge/002_7_0_Latex.png
+002_7/test/forge/002_7_0_WoodGlue.png
+002_7/test/forge/002_7_4_Ecoflex 00-50.png
+002_7/test/forge/002_7_4_Gelatine.png
+002_7/test/forge/002_7_4_Latex.png
+002_7/test/forge/002_7_4_WoodGlue.png
+002_8/train/good/002_8_5.png
+002_8/train/good/002_8_6.png
+002_8/train/good/002_8_7.png
+002_8/train/good/002_8_8.png
+002_8/train/good/002_8_9.png
+002_8/train/forge/002_8_5_Ecoflex 00-50.png
+002_8/train/forge/002_8_5_Gelatine.png
+002_8/train/forge/002_8_5_Latex.png
+002_8/train/forge/002_8_5_WoodGlue.png
+002_8/train/forge/002_8_9_Ecoflex 00-50.png
+002_8/train/forge/002_8_9_Gelatine.png
+002_8/train/forge/002_8_9_Latex.png
+002_8/train/forge/002_8_9_WoodGlue.png
+002_8/test/good/002_8_0.png
+002_8/test/good/002_8_1.png
+002_8/test/good/002_8_2.png
+002_8/test/good/002_8_3.png
+002_8/test/good/002_8_4.png
+002_8/test/forge/002_8_0_Ecoflex 00-50.png
+002_8/test/forge/002_8_0_Gelatine.png
+002_8/test/forge/002_8_0_Latex.png
+002_8/test/forge/002_8_0_WoodGlue.png
+002_8/test/forge/002_8_4_Ecoflex 00-50.png
+002_8/test/forge/002_8_4_Gelatine.png
+002_8/test/forge/002_8_4_Latex.png
+002_8/test/forge/002_8_4_WoodGlue.png
+002_9/train/good/002_9_5.png
+002_9/train/good/002_9_6.png
+002_9/train/good/002_9_7.png
+002_9/train/good/002_9_8.png
+002_9/train/good/002_9_9.png
+002_9/train/forge/002_9_5_Ecoflex 00-50.png
+002_9/train/forge/002_9_5_Gelatine.png
+002_9/train/forge/002_9_5_Latex.png
+002_9/train/forge/002_9_5_WoodGlue.png
+002_9/train/forge/002_9_9_Ecoflex 00-50.png
+002_9/train/forge/002_9_9_Gelatine.png
+002_9/train/forge/002_9_9_Latex.png
+002_9/train/forge/002_9_9_WoodGlue.png
+002_9/test/good/002_9_0.png
+002_9/test/good/002_9_1.png
+002_9/test/good/002_9_2.png
+002_9/test/good/002_9_3.png
+002_9/test/good/002_9_4.png
+002_9/test/forge/002_9_0_Ecoflex 00-50.png
+002_9/test/forge/002_9_0_Gelatine.png
+002_9/test/forge/002_9_0_Latex.png
+002_9/test/forge/002_9_0_WoodGlue.png
+002_9/test/forge/002_9_4_Ecoflex 00-50.png
+002_9/test/forge/002_9_4_Gelatine.png
+002_9/test/forge/002_9_4_Latex.png
+002_9/test/forge/002_9_4_WoodGlue.png
+003_0/train/good/003_0_5.png
+003_0/train/good/003_0_6.png
+003_0/train/good/003_0_7.png
+003_0/train/good/003_0_8.png
+003_0/train/good/003_0_9.png
+003_0/train/forge/003_0_4_Latex.png
+003_0/train/forge/003_0_4_WoodGlue.png
+003_0/train/forge/003_0_9_Ecoflex 00-50.png
+003_0/train/forge/003_0_9_Gelatine.png
+003_0/train/forge/003_0_9_Latex.png
+003_0/train/forge/003_0_9_WoodGlue.png
+003_0/test/good/003_0_0.png
+003_0/test/good/003_0_1.png
+003_0/test/good/003_0_2.png
+003_0/test/good/003_0_3.png
+003_0/test/good/003_0_4.png
+003_0/test/forge/003_0_0_Ecoflex 00-50.png
+003_0/test/forge/003_0_0_Gelatine.png
+003_0/test/forge/003_0_0_Latex.png
+003_0/test/forge/003_0_0_WoodGlue.png
+003_0/test/forge/003_0_4_Ecoflex 00-50.png
+003_0/test/forge/003_0_4_Gelatine.png
+003_1/train/good/003_1_5.png
+003_1/train/good/003_1_6.png
+003_1/train/good/003_1_7.png
+003_1/train/good/003_1_8.png
+003_1/train/good/003_1_9.png
+003_1/train/forge/003_1_4_Latex.png
+003_1/train/forge/003_1_4_WoodGlue.png
+003_1/train/forge/003_1_9_Ecoflex 00-50.png
+003_1/train/forge/003_1_9_Gelatine.png
+003_1/train/forge/003_1_9_Latex.png
+003_1/train/forge/003_1_9_WoodGlue.png
+003_1/test/good/003_1_0.png
+003_1/test/good/003_1_1.png
+003_1/test/good/003_1_2.png
+003_1/test/good/003_1_3.png
+003_1/test/good/003_1_4.png
+003_1/test/forge/003_1_0_Ecoflex 00-50.png
+003_1/test/forge/003_1_0_Gelatine.png
+003_1/test/forge/003_1_0_Latex.png
+003_1/test/forge/003_1_0_WoodGlue.png
+003_1/test/forge/003_1_4_Ecoflex 00-50.png
+003_1/test/forge/003_1_4_Gelatine.png
+003_2/train/good/003_2_5.png
+003_2/train/good/003_2_6.png
+003_2/train/good/003_2_7.png
+003_2/train/good/003_2_8.png
+003_2/train/good/003_2_9.png
+003_2/train/forge/003_2_4_Latex.png
+003_2/train/forge/003_2_4_WoodGlue.png
+003_2/train/forge/003_2_9_Ecoflex 00-50.png
+003_2/train/forge/003_2_9_Gelatine.png
+003_2/train/forge/003_2_9_Latex.png
+003_2/train/forge/003_2_9_WoodGlue.png
+003_2/test/good/003_2_0.png
+003_2/test/good/003_2_1.png
+003_2/test/good/003_2_2.png
+003_2/test/good/003_2_3.png
+003_2/test/good/003_2_4.png
+003_2/test/forge/003_2_0_Ecoflex 00-50.png
+003_2/test/forge/003_2_0_Gelatine.png
+003_2/test/forge/003_2_0_Latex.png
+003_2/test/forge/003_2_0_WoodGlue.png
+003_2/test/forge/003_2_4_Ecoflex 00-50.png
+003_2/test/forge/003_2_4_Gelatine.png
+003_3/train/good/003_3_5.png
+003_3/train/good/003_3_6.png
+003_3/train/good/003_3_7.png
+003_3/train/good/003_3_8.png
+003_3/train/good/003_3_9.png
+003_3/train/forge/003_3_4_Latex.png
+003_3/train/forge/003_3_4_WoodGlue.png
+003_3/train/forge/003_3_9_Ecoflex 00-50.png
+003_3/train/forge/003_3_9_Gelatine.png
+003_3/train/forge/003_3_9_Latex.png
+003_3/train/forge/003_3_9_WoodGlue.png
+003_3/test/good/003_3_0.png
+003_3/test/good/003_3_1.png
+003_3/test/good/003_3_2.png
+003_3/test/good/003_3_3.png
+003_3/test/good/003_3_4.png
+003_3/test/forge/003_3_0_Ecoflex 00-50.png
+003_3/test/forge/003_3_0_Gelatine.png
+003_3/test/forge/003_3_0_Latex.png
+003_3/test/forge/003_3_0_WoodGlue.png
+003_3/test/forge/003_3_4_Ecoflex 00-50.png
+003_3/test/forge/003_3_4_Gelatine.png
+003_4/train/good/003_4_5.png
+003_4/train/good/003_4_6.png
+003_4/train/good/003_4_7.png
+003_4/train/good/003_4_8.png
+003_4/train/good/003_4_9.png
+003_4/train/forge/003_4_4_Latex.png
+003_4/train/forge/003_4_4_WoodGlue.png
+003_4/train/forge/003_4_9_Ecoflex 00-50.png
+003_4/train/forge/003_4_9_Gelatine.png
+003_4/train/forge/003_4_9_Latex.png
+003_4/train/forge/003_4_9_WoodGlue.png
+003_4/test/good/003_4_0.png
+003_4/test/good/003_4_1.png
+003_4/test/good/003_4_2.png
+003_4/test/good/003_4_3.png
+003_4/test/good/003_4_4.png
+003_4/test/forge/003_4_0_Ecoflex 00-50.png
+003_4/test/forge/003_4_0_Gelatine.png
+003_4/test/forge/003_4_0_Latex.png
+003_4/test/forge/003_4_0_WoodGlue.png
+003_4/test/forge/003_4_4_Ecoflex 00-50.png
+003_4/test/forge/003_4_4_Gelatine.png
+003_5/train/good/003_5_5.png
+003_5/train/good/003_5_6.png
+003_5/train/good/003_5_7.png
+003_5/train/good/003_5_8.png
+003_5/train/good/003_5_9.png
+003_5/train/forge/003_5_4_Latex.png
+003_5/train/forge/003_5_4_WoodGlue.png
+003_5/train/forge/003_5_9_Ecoflex 00-50.png
+003_5/train/forge/003_5_9_Gelatine.png
+003_5/train/forge/003_5_9_Latex.png
+003_5/train/forge/003_5_9_WoodGlue.png
+003_5/test/good/003_5_0.png
+003_5/test/good/003_5_1.png
+003_5/test/good/003_5_2.png
+003_5/test/good/003_5_3.png
+003_5/test/good/003_5_4.png
+003_5/test/forge/003_5_0_Ecoflex 00-50.png
+003_5/test/forge/003_5_0_Gelatine.png
+003_5/test/forge/003_5_0_Latex.png
+003_5/test/forge/003_5_0_WoodGlue.png
+003_5/test/forge/003_5_4_Ecoflex 00-50.png
+003_5/test/forge/003_5_4_Gelatine.png
+003_6/train/good/003_6_5.png
+003_6/train/good/003_6_6.png
+003_6/train/good/003_6_7.png
+003_6/train/good/003_6_8.png
+003_6/train/good/003_6_9.png
+003_6/train/forge/003_6_4_Latex.png
+003_6/train/forge/003_6_4_WoodGlue.png
+003_6/train/forge/003_6_9_Ecoflex 00-50.png
+003_6/train/forge/003_6_9_Gelatine.png
+003_6/train/forge/003_6_9_Latex.png
+003_6/train/forge/003_6_9_WoodGlue.png
+003_6/test/good/003_6_0.png
+003_6/test/good/003_6_1.png
+003_6/test/good/003_6_2.png
+003_6/test/good/003_6_3.png
+003_6/test/good/003_6_4.png
+003_6/test/forge/003_6_0_Ecoflex 00-50.png
+003_6/test/forge/003_6_0_Gelatine.png
+003_6/test/forge/003_6_0_Latex.png
+003_6/test/forge/003_6_0_WoodGlue.png
+003_6/test/forge/003_6_4_Ecoflex 00-50.png
+003_6/test/forge/003_6_4_Gelatine.png
+003_7/train/good/003_7_5.png
+003_7/train/good/003_7_6.png
+003_7/train/good/003_7_7.png
+003_7/train/good/003_7_8.png
+003_7/train/good/003_7_9.png
+003_7/train/forge/003_7_4_Latex.png
+003_7/train/forge/003_7_4_WoodGlue.png
+003_7/train/forge/003_7_9_Ecoflex 00-50.png
+003_7/train/forge/003_7_9_Gelatine.png
+003_7/train/forge/003_7_9_Latex.png
+003_7/train/forge/003_7_9_WoodGlue.png
+003_7/test/good/003_7_0.png
+003_7/test/good/003_7_1.png
+003_7/test/good/003_7_2.png
+003_7/test/good/003_7_3.png
+003_7/test/good/003_7_4.png
+003_7/test/forge/003_7_0_Ecoflex 00-50.png
+003_7/test/forge/003_7_0_Gelatine.png
+003_7/test/forge/003_7_0_Latex.png
+003_7/test/forge/003_7_0_WoodGlue.png
+003_7/test/forge/003_7_4_Ecoflex 00-50.png
+003_7/test/forge/003_7_4_Gelatine.png
+003_8/train/good/003_8_5.png
+003_8/train/good/003_8_6.png
+003_8/train/good/003_8_7.png
+003_8/train/good/003_8_8.png
+003_8/train/good/003_8_9.png
+003_8/train/forge/003_8_4_Latex.png
+003_8/train/forge/003_8_4_WoodGlue.png
+003_8/train/forge/003_8_9_Ecoflex 00-50.png
+003_8/train/forge/003_8_9_Gelatine.png
+003_8/train/forge/003_8_9_Latex.png
+003_8/train/forge/003_8_9_WoodGlue.png
+003_8/test/good/003_8_0.png
+003_8/test/good/003_8_1.png
+003_8/test/good/003_8_2.png
+003_8/test/good/003_8_3.png
+003_8/test/good/003_8_4.png
+003_8/test/forge/003_8_0_Ecoflex 00-50.png
+003_8/test/forge/003_8_0_Gelatine.png
+003_8/test/forge/003_8_0_Latex.png
+003_8/test/forge/003_8_0_WoodGlue.png
+003_8/test/forge/003_8_4_Ecoflex 00-50.png
+003_8/test/forge/003_8_4_Gelatine.png
+003_9/train/good/003_9_5.png
+003_9/train/good/003_9_6.png
+003_9/train/good/003_9_7.png
+003_9/train/good/003_9_8.png
+003_9/train/good/003_9_9.png
+003_9/train/forge/003_9_4_Latex.png
+003_9/train/forge/003_9_4_WoodGlue.png
+003_9/train/forge/003_9_9_Ecoflex 00-50.png
+003_9/train/forge/003_9_9_Gelatine.png
+003_9/train/forge/003_9_9_Latex.png
+003_9/train/forge/003_9_9_WoodGlue.png
+003_9/test/good/003_9_0.png
+003_9/test/good/003_9_1.png
+003_9/test/good/003_9_2.png
+003_9/test/good/003_9_3.png
+003_9/test/good/003_9_4.png
+003_9/test/forge/003_9_0_Ecoflex 00-50.png
+003_9/test/forge/003_9_0_Gelatine.png
+003_9/test/forge/003_9_0_Latex.png
+003_9/test/forge/003_9_0_WoodGlue.png
+003_9/test/forge/003_9_4_Ecoflex 00-50.png
+003_9/test/forge/003_9_4_Gelatine.png
+004_0/train/good/004_0_5.png
+004_0/train/good/004_0_6.png
+004_0/train/good/004_0_7.png
+004_0/train/good/004_0_8.png
+004_0/train/good/004_0_9.png
+004_0/train/forge/004_0_5_Ecoflex 00-50.png
+004_0/train/forge/004_0_5_Gelatine.png
+004_0/train/forge/004_0_5_Latex.png
+004_0/train/forge/004_0_5_Liquid Ecoflex.png
+004_0/train/forge/004_0_5_RTV.png
+004_0/train/forge/004_0_5_WoodGlue.png
+004_0/train/forge/004_0_9_Ecoflex 00-50.png
+004_0/train/forge/004_0_9_Gelatine.png
+004_0/train/forge/004_0_9_Latex.png
+004_0/train/forge/004_0_9_Liquid Ecoflex.png
+004_0/train/forge/004_0_9_RTV.png
+004_0/train/forge/004_0_9_WoodGlue.png
+004_0/test/good/004_0_0.png
+004_0/test/good/004_0_1.png
+004_0/test/good/004_0_2.png
+004_0/test/good/004_0_3.png
+004_0/test/good/004_0_4.png
+004_0/test/forge/004_0_0_Ecoflex 00-50.png
+004_0/test/forge/004_0_0_Gelatine.png
+004_0/test/forge/004_0_0_Latex.png
+004_0/test/forge/004_0_0_Liquid Ecoflex.png
+004_0/test/forge/004_0_0_RTV.png
+004_0/test/forge/004_0_0_WoodGlue.png
+004_0/test/forge/004_0_4_Ecoflex 00-50.png
+004_0/test/forge/004_0_4_Gelatine.png
+004_0/test/forge/004_0_4_Latex.png
+004_0/test/forge/004_0_4_Liquid Ecoflex.png
+004_0/test/forge/004_0_4_RTV.png
+004_0/test/forge/004_0_4_WoodGlue.png
+004_1/train/good/004_1_5.png
+004_1/train/good/004_1_6.png
+004_1/train/good/004_1_7.png
+004_1/train/good/004_1_8.png
+004_1/train/good/004_1_9.png
+004_1/train/forge/004_1_5_Ecoflex 00-50.png
+004_1/train/forge/004_1_5_Gelatine.png
+004_1/train/forge/004_1_5_Latex.png
+004_1/train/forge/004_1_5_Liquid Ecoflex.png
+004_1/train/forge/004_1_5_RTV.png
+004_1/train/forge/004_1_5_WoodGlue.png
+004_1/train/forge/004_1_9_Ecoflex 00-50.png
+004_1/train/forge/004_1_9_Gelatine.png
+004_1/train/forge/004_1_9_Latex.png
+004_1/train/forge/004_1_9_Liquid Ecoflex.png
+004_1/train/forge/004_1_9_RTV.png
+004_1/train/forge/004_1_9_WoodGlue.png
+004_1/test/good/004_1_0.png
+004_1/test/good/004_1_1.png
+004_1/test/good/004_1_2.png
+004_1/test/good/004_1_3.png
+004_1/test/good/004_1_4.png
+004_1/test/forge/004_1_0_Ecoflex 00-50.png
+004_1/test/forge/004_1_0_Gelatine.png
+004_1/test/forge/004_1_0_Latex.png
+004_1/test/forge/004_1_0_Liquid Ecoflex.png
+004_1/test/forge/004_1_0_RTV.png
+004_1/test/forge/004_1_0_WoodGlue.png
+004_1/test/forge/004_1_4_Ecoflex 00-50.png
+004_1/test/forge/004_1_4_Gelatine.png
+004_1/test/forge/004_1_4_Latex.png
+004_1/test/forge/004_1_4_Liquid Ecoflex.png
+004_1/test/forge/004_1_4_RTV.png
+004_1/test/forge/004_1_4_WoodGlue.png
+004_2/train/good/004_2_5.png
+004_2/train/good/004_2_6.png
+004_2/train/good/004_2_7.png
+004_2/train/good/004_2_8.png
+004_2/train/good/004_2_9.png
+004_2/train/forge/004_2_5_Ecoflex 00-50.png
+004_2/train/forge/004_2_5_Gelatine.png
+004_2/train/forge/004_2_5_Latex.png
+004_2/train/forge/004_2_5_Liquid Ecoflex.png
+004_2/train/forge/004_2_5_RTV.png
+004_2/train/forge/004_2_5_WoodGlue.png
+004_2/train/forge/004_2_9_Ecoflex 00-50.png
+004_2/train/forge/004_2_9_Gelatine.png
+004_2/train/forge/004_2_9_Latex.png
+004_2/train/forge/004_2_9_Liquid Ecoflex.png
+004_2/train/forge/004_2_9_RTV.png
+004_2/train/forge/004_2_9_WoodGlue.png
+004_2/test/good/004_2_0.png
+004_2/test/good/004_2_1.png
+004_2/test/good/004_2_2.png
+004_2/test/good/004_2_3.png
+004_2/test/good/004_2_4.png
+004_2/test/forge/004_2_0_Ecoflex 00-50.png
+004_2/test/forge/004_2_0_Gelatine.png
+004_2/test/forge/004_2_0_Latex.png
+004_2/test/forge/004_2_0_Liquid Ecoflex.png
+004_2/test/forge/004_2_0_RTV.png
+004_2/test/forge/004_2_0_WoodGlue.png
+004_2/test/forge/004_2_4_Ecoflex 00-50.png
+004_2/test/forge/004_2_4_Gelatine.png
+004_2/test/forge/004_2_4_Latex.png
+004_2/test/forge/004_2_4_Liquid Ecoflex.png
+004_2/test/forge/004_2_4_RTV.png
+004_2/test/forge/004_2_4_WoodGlue.png
+004_3/train/good/004_3_5.png
+004_3/train/good/004_3_6.png
+004_3/train/good/004_3_7.png
+004_3/train/good/004_3_8.png
+004_3/train/good/004_3_9.png
+004_3/train/forge/004_3_5_Ecoflex 00-50.png
+004_3/train/forge/004_3_5_Gelatine.png
+004_3/train/forge/004_3_5_Latex.png
+004_3/train/forge/004_3_5_Liquid Ecoflex.png
+004_3/train/forge/004_3_5_RTV.png
+004_3/train/forge/004_3_5_WoodGlue.png
+004_3/train/forge/004_3_9_Ecoflex 00-50.png
+004_3/train/forge/004_3_9_Gelatine.png
+004_3/train/forge/004_3_9_Latex.png
+004_3/train/forge/004_3_9_Liquid Ecoflex.png
+004_3/train/forge/004_3_9_RTV.png
+004_3/train/forge/004_3_9_WoodGlue.png
+004_3/test/good/004_3_0.png
+004_3/test/good/004_3_1.png
+004_3/test/good/004_3_2.png
+004_3/test/good/004_3_3.png
+004_3/test/good/004_3_4.png
+004_3/test/forge/004_3_0_Ecoflex 00-50.png
+004_3/test/forge/004_3_0_Gelatine.png
+004_3/test/forge/004_3_0_Latex.png
+004_3/test/forge/004_3_0_Liquid Ecoflex.png
+004_3/test/forge/004_3_0_RTV.png
+004_3/test/forge/004_3_0_WoodGlue.png
+004_3/test/forge/004_3_4_Ecoflex 00-50.png
+004_3/test/forge/004_3_4_Gelatine.png
+004_3/test/forge/004_3_4_Latex.png
+004_3/test/forge/004_3_4_Liquid Ecoflex.png
+004_3/test/forge/004_3_4_RTV.png
+004_3/test/forge/004_3_4_WoodGlue.png
+004_4/train/good/004_4_5.png
+004_4/train/good/004_4_6.png
+004_4/train/good/004_4_7.png
+004_4/train/good/004_4_8.png
+004_4/train/good/004_4_9.png
+004_4/train/forge/004_4_5_Ecoflex 00-50.png
+004_4/train/forge/004_4_5_Gelatine.png
+004_4/train/forge/004_4_5_Latex.png
+004_4/train/forge/004_4_5_Liquid Ecoflex.png
+004_4/train/forge/004_4_5_RTV.png
+004_4/train/forge/004_4_5_WoodGlue.png
+004_4/train/forge/004_4_9_Ecoflex 00-50.png
+004_4/train/forge/004_4_9_Gelatine.png
+004_4/train/forge/004_4_9_Latex.png
+004_4/train/forge/004_4_9_Liquid Ecoflex.png
+004_4/train/forge/004_4_9_RTV.png
+004_4/train/forge/004_4_9_WoodGlue.png
+004_4/test/good/004_4_0.png
+004_4/test/good/004_4_1.png
+004_4/test/good/004_4_2.png
+004_4/test/good/004_4_3.png
+004_4/test/good/004_4_4.png
+004_4/test/forge/004_4_0_Ecoflex 00-50.png
+004_4/test/forge/004_4_0_Gelatine.png
+004_4/test/forge/004_4_0_Latex.png
+004_4/test/forge/004_4_0_Liquid Ecoflex.png
+004_4/test/forge/004_4_0_RTV.png
+004_4/test/forge/004_4_0_WoodGlue.png
+004_4/test/forge/004_4_4_Ecoflex 00-50.png
+004_4/test/forge/004_4_4_Gelatine.png
+004_4/test/forge/004_4_4_Latex.png
+004_4/test/forge/004_4_4_Liquid Ecoflex.png
+004_4/test/forge/004_4_4_RTV.png
+004_4/test/forge/004_4_4_WoodGlue.png
+004_5/train/good/004_5_5.png
+004_5/train/good/004_5_6.png
+004_5/train/good/004_5_7.png
+004_5/train/good/004_5_8.png
+004_5/train/good/004_5_9.png
+004_5/train/forge/004_5_5_Ecoflex 00-50.png
+004_5/train/forge/004_5_5_Gelatine.png
+004_5/train/forge/004_5_5_Latex.png
+004_5/train/forge/004_5_5_Liquid Ecoflex.png
+004_5/train/forge/004_5_5_RTV.png
+004_5/train/forge/004_5_5_WoodGlue.png
+004_5/train/forge/004_5_9_Ecoflex 00-50.png
+004_5/train/forge/004_5_9_Gelatine.png
+004_5/train/forge/004_5_9_Latex.png
+004_5/train/forge/004_5_9_Liquid Ecoflex.png
+004_5/train/forge/004_5_9_RTV.png
+004_5/train/forge/004_5_9_WoodGlue.png
+004_5/test/good/004_5_0.png
+004_5/test/good/004_5_1.png
+004_5/test/good/004_5_2.png
+004_5/test/good/004_5_3.png
+004_5/test/good/004_5_4.png
+004_5/test/forge/004_5_0_Ecoflex 00-50.png
+004_5/test/forge/004_5_0_Gelatine.png
+004_5/test/forge/004_5_0_Latex.png
+004_5/test/forge/004_5_0_Liquid Ecoflex.png
+004_5/test/forge/004_5_0_RTV.png
+004_5/test/forge/004_5_0_WoodGlue.png
+004_5/test/forge/004_5_4_Ecoflex 00-50.png
+004_5/test/forge/004_5_4_Gelatine.png
+004_5/test/forge/004_5_4_Latex.png
+004_5/test/forge/004_5_4_Liquid Ecoflex.png
+004_5/test/forge/004_5_4_RTV.png
+004_5/test/forge/004_5_4_WoodGlue.png
+004_6/train/good/004_6_5.png
+004_6/train/good/004_6_6.png
+004_6/train/good/004_6_7.png
+004_6/train/good/004_6_8.png
+004_6/train/good/004_6_9.png
+004_6/train/forge/004_6_5_Ecoflex 00-50.png
+004_6/train/forge/004_6_5_Gelatine.png
+004_6/train/forge/004_6_5_Latex.png
+004_6/train/forge/004_6_5_Liquid Ecoflex.png
+004_6/train/forge/004_6_5_RTV.png
+004_6/train/forge/004_6_5_WoodGlue.png
+004_6/train/forge/004_6_9_Ecoflex 00-50.png
+004_6/train/forge/004_6_9_Gelatine.png
+004_6/train/forge/004_6_9_Latex.png
+004_6/train/forge/004_6_9_Liquid Ecoflex.png
+004_6/train/forge/004_6_9_RTV.png
+004_6/train/forge/004_6_9_WoodGlue.png
+004_6/test/good/004_6_0.png
+004_6/test/good/004_6_1.png
+004_6/test/good/004_6_2.png
+004_6/test/good/004_6_3.png
+004_6/test/good/004_6_4.png
+004_6/test/forge/004_6_0_Ecoflex 00-50.png
+004_6/test/forge/004_6_0_Gelatine.png
+004_6/test/forge/004_6_0_Latex.png
+004_6/test/forge/004_6_0_Liquid Ecoflex.png
+004_6/test/forge/004_6_0_RTV.png
+004_6/test/forge/004_6_0_WoodGlue.png
+004_6/test/forge/004_6_4_Ecoflex 00-50.png
+004_6/test/forge/004_6_4_Gelatine.png
+004_6/test/forge/004_6_4_Latex.png
+004_6/test/forge/004_6_4_Liquid Ecoflex.png
+004_6/test/forge/004_6_4_RTV.png
+004_6/test/forge/004_6_4_WoodGlue.png
+004_7/train/good/004_7_5.png
+004_7/train/good/004_7_6.png
+004_7/train/good/004_7_7.png
+004_7/train/good/004_7_8.png
+004_7/train/good/004_7_9.png
+004_7/train/forge/004_7_5_Ecoflex 00-50.png
+004_7/train/forge/004_7_5_Gelatine.png
+004_7/train/forge/004_7_5_Latex.png
+004_7/train/forge/004_7_5_Liquid Ecoflex.png
+004_7/train/forge/004_7_5_RTV.png
+004_7/train/forge/004_7_5_WoodGlue.png
+004_7/train/forge/004_7_9_Ecoflex 00-50.png
+004_7/train/forge/004_7_9_Gelatine.png
+004_7/train/forge/004_7_9_Latex.png
+004_7/train/forge/004_7_9_Liquid Ecoflex.png
+004_7/train/forge/004_7_9_RTV.png
+004_7/train/forge/004_7_9_WoodGlue.png
+004_7/test/good/004_7_0.png
+004_7/test/good/004_7_1.png
+004_7/test/good/004_7_2.png
+004_7/test/good/004_7_3.png
+004_7/test/good/004_7_4.png
+004_7/test/forge/004_7_0_Ecoflex 00-50.png
+004_7/test/forge/004_7_0_Gelatine.png
+004_7/test/forge/004_7_0_Latex.png
+004_7/test/forge/004_7_0_Liquid Ecoflex.png
+004_7/test/forge/004_7_0_RTV.png
+004_7/test/forge/004_7_0_WoodGlue.png
+004_7/test/forge/004_7_4_Ecoflex 00-50.png
+004_7/test/forge/004_7_4_Gelatine.png
+004_7/test/forge/004_7_4_Latex.png
+004_7/test/forge/004_7_4_Liquid Ecoflex.png
+004_7/test/forge/004_7_4_RTV.png
+004_7/test/forge/004_7_4_WoodGlue.png
+004_8/train/good/004_8_5.png
+004_8/train/good/004_8_6.png
+004_8/train/good/004_8_7.png
+004_8/train/good/004_8_8.png
+004_8/train/good/004_8_9.png
+004_8/train/forge/004_8_5_Ecoflex 00-50.png
+004_8/train/forge/004_8_5_Gelatine.png
+004_8/train/forge/004_8_5_Latex.png
+004_8/train/forge/004_8_5_Liquid Ecoflex.png
+004_8/train/forge/004_8_5_RTV.png
+004_8/train/forge/004_8_5_WoodGlue.png
+004_8/train/forge/004_8_9_Ecoflex 00-50.png
+004_8/train/forge/004_8_9_Gelatine.png
+004_8/train/forge/004_8_9_Latex.png
+004_8/train/forge/004_8_9_Liquid Ecoflex.png
+004_8/train/forge/004_8_9_RTV.png
+004_8/train/forge/004_8_9_WoodGlue.png
+004_8/test/good/004_8_0.png
+004_8/test/good/004_8_1.png
+004_8/test/good/004_8_2.png
+004_8/test/good/004_8_3.png
+004_8/test/good/004_8_4.png
+004_8/test/forge/004_8_0_Ecoflex 00-50.png
+004_8/test/forge/004_8_0_Gelatine.png
+004_8/test/forge/004_8_0_Latex.png
+004_8/test/forge/004_8_0_Liquid Ecoflex.png
+004_8/test/forge/004_8_0_RTV.png
+004_8/test/forge/004_8_0_WoodGlue.png
+004_8/test/forge/004_8_4_Ecoflex 00-50.png
+004_8/test/forge/004_8_4_Gelatine.png
+004_8/test/forge/004_8_4_Latex.png
+004_8/test/forge/004_8_4_Liquid Ecoflex.png
+004_8/test/forge/004_8_4_RTV.png
+004_8/test/forge/004_8_4_WoodGlue.png
+004_9/train/good/004_9_5.png
+004_9/train/good/004_9_6.png
+004_9/train/good/004_9_7.png
+004_9/train/good/004_9_8.png
+004_9/train/good/004_9_9.png
+004_9/train/forge/004_9_5_Ecoflex 00-50.png
+004_9/train/forge/004_9_5_Gelatine.png
+004_9/train/forge/004_9_5_Latex.png
+004_9/train/forge/004_9_5_Liquid Ecoflex.png
+004_9/train/forge/004_9_5_RTV.png
+004_9/train/forge/004_9_5_WoodGlue.png
+004_9/train/forge/004_9_9_Ecoflex 00-50.png
+004_9/train/forge/004_9_9_Gelatine.png
+004_9/train/forge/004_9_9_Latex.png
+004_9/train/forge/004_9_9_Liquid Ecoflex.png
+004_9/train/forge/004_9_9_RTV.png
+004_9/train/forge/004_9_9_WoodGlue.png
+004_9/test/good/004_9_0.png
+004_9/test/good/004_9_1.png
+004_9/test/good/004_9_2.png
+004_9/test/good/004_9_3.png
+004_9/test/good/004_9_4.png
+004_9/test/forge/004_9_0_Ecoflex 00-50.png
+004_9/test/forge/004_9_0_Gelatine.png
+004_9/test/forge/004_9_0_Latex.png
+004_9/test/forge/004_9_0_Liquid Ecoflex.png
+004_9/test/forge/004_9_0_RTV.png
+004_9/test/forge/004_9_0_WoodGlue.png
+004_9/test/forge/004_9_4_Ecoflex 00-50.png
+004_9/test/forge/004_9_4_Gelatine.png
+004_9/test/forge/004_9_4_Latex.png
+004_9/test/forge/004_9_4_Liquid Ecoflex.png
+004_9/test/forge/004_9_4_RTV.png
+004_9/test/forge/004_9_4_WoodGlue.png
+007_0/train/good/007_0_5.png
+007_0/train/good/007_0_6.png
+007_0/train/good/007_0_7.png
+007_0/train/good/007_0_8.png
+007_0/train/good/007_0_9.png
+007_0/train/forge/007_0_4_Liquid Ecoflex.png
+007_0/train/forge/007_0_4_RTV.png
+007_0/train/forge/007_0_4_WoodGlue.png
+007_0/train/forge/007_0_9_Ecoflex 00-50.png
+007_0/train/forge/007_0_9_Gelatine.png
+007_0/train/forge/007_0_9_Latex.png
+007_0/train/forge/007_0_9_Liquid Ecoflex.png
+007_0/train/forge/007_0_9_RTV.png
+007_0/train/forge/007_0_9_WoodGlue.png
+007_0/test/good/007_0_0.png
+007_0/test/good/007_0_1.png
+007_0/test/good/007_0_2.png
+007_0/test/good/007_0_3.png
+007_0/test/good/007_0_4.png
+007_0/test/forge/007_0_0_Ecoflex 00-50.png
+007_0/test/forge/007_0_0_Gelatine.png
+007_0/test/forge/007_0_0_Latex.png
+007_0/test/forge/007_0_0_Liquid Ecoflex.png
+007_0/test/forge/007_0_0_RTV.png
+007_0/test/forge/007_0_0_WoodGlue.png
+007_0/test/forge/007_0_4_Ecoflex 00-50.png
+007_0/test/forge/007_0_4_Gelatine.png
+007_0/test/forge/007_0_4_Latex.png
+007_1/train/good/007_1_5.png
+007_1/train/good/007_1_6.png
+007_1/train/good/007_1_7.png
+007_1/train/good/007_1_8.png
+007_1/train/good/007_1_9.png
+007_1/train/forge/007_1_4_Liquid Ecoflex.png
+007_1/train/forge/007_1_4_RTV.png
+007_1/train/forge/007_1_4_WoodGlue.png
+007_1/train/forge/007_1_9_Ecoflex 00-50.png
+007_1/train/forge/007_1_9_Gelatine.png
+007_1/train/forge/007_1_9_Latex.png
+007_1/train/forge/007_1_9_Liquid Ecoflex.png
+007_1/train/forge/007_1_9_RTV.png
+007_1/train/forge/007_1_9_WoodGlue.png
+007_1/test/good/007_1_0.png
+007_1/test/good/007_1_1.png
+007_1/test/good/007_1_2.png
+007_1/test/good/007_1_3.png
+007_1/test/good/007_1_4.png
+007_1/test/forge/007_1_0_Ecoflex 00-50.png
+007_1/test/forge/007_1_0_Gelatine.png
+007_1/test/forge/007_1_0_Latex.png
+007_1/test/forge/007_1_0_Liquid Ecoflex.png
+007_1/test/forge/007_1_0_RTV.png
+007_1/test/forge/007_1_0_WoodGlue.png
+007_1/test/forge/007_1_4_Ecoflex 00-50.png
+007_1/test/forge/007_1_4_Gelatine.png
+007_1/test/forge/007_1_4_Latex.png
+007_2/train/good/007_2_5.png
+007_2/train/good/007_2_6.png
+007_2/train/good/007_2_7.png
+007_2/train/good/007_2_8.png
+007_2/train/good/007_2_9.png
+007_2/train/forge/007_2_4_Liquid Ecoflex.png
+007_2/train/forge/007_2_4_RTV.png
+007_2/train/forge/007_2_4_WoodGlue.png
+007_2/train/forge/007_2_9_Ecoflex 00-50.png
+007_2/train/forge/007_2_9_Gelatine.png
+007_2/train/forge/007_2_9_Latex.png
+007_2/train/forge/007_2_9_Liquid Ecoflex.png
+007_2/train/forge/007_2_9_RTV.png
+007_2/train/forge/007_2_9_WoodGlue.png
+007_2/test/good/007_2_0.png
+007_2/test/good/007_2_1.png
+007_2/test/good/007_2_2.png
+007_2/test/good/007_2_3.png
+007_2/test/good/007_2_4.png
+007_2/test/forge/007_2_0_Ecoflex 00-50.png
+007_2/test/forge/007_2_0_Gelatine.png
+007_2/test/forge/007_2_0_Latex.png
+007_2/test/forge/007_2_0_Liquid Ecoflex.png
+007_2/test/forge/007_2_0_RTV.png
+007_2/test/forge/007_2_0_WoodGlue.png
+007_2/test/forge/007_2_4_Ecoflex 00-50.png
+007_2/test/forge/007_2_4_Gelatine.png
+007_2/test/forge/007_2_4_Latex.png
+007_3/train/good/007_3_5.png
+007_3/train/good/007_3_6.png
+007_3/train/good/007_3_7.png
+007_3/train/good/007_3_8.png
+007_3/train/good/007_3_9.png
+007_3/train/forge/007_3_4_Liquid Ecoflex.png
+007_3/train/forge/007_3_4_RTV.png
+007_3/train/forge/007_3_4_WoodGlue.png
+007_3/train/forge/007_3_9_Ecoflex 00-50.png
+007_3/train/forge/007_3_9_Gelatine.png
+007_3/train/forge/007_3_9_Latex.png
+007_3/train/forge/007_3_9_Liquid Ecoflex.png
+007_3/train/forge/007_3_9_RTV.png
+007_3/train/forge/007_3_9_WoodGlue.png
+007_3/test/good/007_3_0.png
+007_3/test/good/007_3_1.png
+007_3/test/good/007_3_2.png
+007_3/test/good/007_3_3.png
+007_3/test/good/007_3_4.png
+007_3/test/forge/007_3_0_Ecoflex 00-50.png
+007_3/test/forge/007_3_0_Gelatine.png
+007_3/test/forge/007_3_0_Latex.png
+007_3/test/forge/007_3_0_Liquid Ecoflex.png
+007_3/test/forge/007_3_0_RTV.png
+007_3/test/forge/007_3_0_WoodGlue.png
+007_3/test/forge/007_3_4_Ecoflex 00-50.png
+007_3/test/forge/007_3_4_Gelatine.png
+007_3/test/forge/007_3_4_Latex.png
+007_4/train/good/007_4_5.png
+007_4/train/good/007_4_6.png
+007_4/train/good/007_4_7.png
+007_4/train/good/007_4_8.png
+007_4/train/good/007_4_9.png
+007_4/train/forge/007_4_4_Liquid Ecoflex.png
+007_4/train/forge/007_4_4_RTV.png
+007_4/train/forge/007_4_4_WoodGlue.png
+007_4/train/forge/007_4_9_Ecoflex 00-50.png
+007_4/train/forge/007_4_9_Gelatine.png
+007_4/train/forge/007_4_9_Latex.png
+007_4/train/forge/007_4_9_Liquid Ecoflex.png
+007_4/train/forge/007_4_9_RTV.png
+007_4/train/forge/007_4_9_WoodGlue.png
+007_4/test/good/007_4_0.png
+007_4/test/good/007_4_1.png
+007_4/test/good/007_4_2.png
+007_4/test/good/007_4_3.png
+007_4/test/good/007_4_4.png
+007_4/test/forge/007_4_0_Ecoflex 00-50.png
+007_4/test/forge/007_4_0_Gelatine.png
+007_4/test/forge/007_4_0_Latex.png
+007_4/test/forge/007_4_0_Liquid Ecoflex.png
+007_4/test/forge/007_4_0_RTV.png
+007_4/test/forge/007_4_0_WoodGlue.png
+007_4/test/forge/007_4_4_Ecoflex 00-50.png
+007_4/test/forge/007_4_4_Gelatine.png
+007_4/test/forge/007_4_4_Latex.png
+007_5/train/good/007_5_5.png
+007_5/train/good/007_5_6.png
+007_5/train/good/007_5_7.png
+007_5/train/good/007_5_8.png
+007_5/train/good/007_5_9.png
+007_5/train/forge/007_5_4_Liquid Ecoflex.png
+007_5/train/forge/007_5_4_RTV.png
+007_5/train/forge/007_5_4_WoodGlue.png
+007_5/train/forge/007_5_9_Ecoflex 00-50.png
+007_5/train/forge/007_5_9_Gelatine.png
+007_5/train/forge/007_5_9_Latex.png
+007_5/train/forge/007_5_9_Liquid Ecoflex.png
+007_5/train/forge/007_5_9_RTV.png
+007_5/train/forge/007_5_9_WoodGlue.png
+007_5/test/good/007_5_0.png
+007_5/test/good/007_5_1.png
+007_5/test/good/007_5_2.png
+007_5/test/good/007_5_3.png
+007_5/test/good/007_5_4.png
+007_5/test/forge/007_5_0_Ecoflex 00-50.png
+007_5/test/forge/007_5_0_Gelatine.png
+007_5/test/forge/007_5_0_Latex.png
+007_5/test/forge/007_5_0_Liquid Ecoflex.png
+007_5/test/forge/007_5_0_RTV.png
+007_5/test/forge/007_5_0_WoodGlue.png
+007_5/test/forge/007_5_4_Ecoflex 00-50.png
+007_5/test/forge/007_5_4_Gelatine.png
+007_5/test/forge/007_5_4_Latex.png
+007_6/train/good/007_6_5.png
+007_6/train/good/007_6_6.png
+007_6/train/good/007_6_7.png
+007_6/train/good/007_6_8.png
+007_6/train/good/007_6_9.png
+007_6/train/forge/007_6_4_Liquid Ecoflex.png
+007_6/train/forge/007_6_4_RTV.png
+007_6/train/forge/007_6_4_WoodGlue.png
+007_6/train/forge/007_6_9_Ecoflex 00-50.png
+007_6/train/forge/007_6_9_Gelatine.png
+007_6/train/forge/007_6_9_Latex.png
+007_6/train/forge/007_6_9_Liquid Ecoflex.png
+007_6/train/forge/007_6_9_RTV.png
+007_6/train/forge/007_6_9_WoodGlue.png
+007_6/test/good/007_6_0.png
+007_6/test/good/007_6_1.png
+007_6/test/good/007_6_2.png
+007_6/test/good/007_6_3.png
+007_6/test/good/007_6_4.png
+007_6/test/forge/007_6_0_Ecoflex 00-50.png
+007_6/test/forge/007_6_0_Gelatine.png
+007_6/test/forge/007_6_0_Latex.png
+007_6/test/forge/007_6_0_Liquid Ecoflex.png
+007_6/test/forge/007_6_0_RTV.png
+007_6/test/forge/007_6_0_WoodGlue.png
+007_6/test/forge/007_6_4_Ecoflex 00-50.png
+007_6/test/forge/007_6_4_Gelatine.png
+007_6/test/forge/007_6_4_Latex.png
+007_7/train/good/007_7_5.png
+007_7/train/good/007_7_6.png
+007_7/train/good/007_7_7.png
+007_7/train/good/007_7_8.png
+007_7/train/good/007_7_9.png
+007_7/train/forge/007_7_4_Liquid Ecoflex.png
+007_7/train/forge/007_7_4_RTV.png
+007_7/train/forge/007_7_4_WoodGlue.png
+007_7/train/forge/007_7_9_Ecoflex 00-50.png
+007_7/train/forge/007_7_9_Gelatine.png
+007_7/train/forge/007_7_9_Latex.png
+007_7/train/forge/007_7_9_Liquid Ecoflex.png
+007_7/train/forge/007_7_9_RTV.png
+007_7/train/forge/007_7_9_WoodGlue.png
+007_7/test/good/007_7_0.png
+007_7/test/good/007_7_1.png
+007_7/test/good/007_7_2.png
+007_7/test/good/007_7_3.png
+007_7/test/good/007_7_4.png
+007_7/test/forge/007_7_0_Ecoflex 00-50.png
+007_7/test/forge/007_7_0_Gelatine.png
+007_7/test/forge/007_7_0_Latex.png
+007_7/test/forge/007_7_0_Liquid Ecoflex.png
+007_7/test/forge/007_7_0_RTV.png
+007_7/test/forge/007_7_0_WoodGlue.png
+007_7/test/forge/007_7_4_Ecoflex 00-50.png
+007_7/test/forge/007_7_4_Gelatine.png
+007_7/test/forge/007_7_4_Latex.png
+007_8/train/good/007_8_5.png
+007_8/train/good/007_8_6.png
+007_8/train/good/007_8_7.png
+007_8/train/good/007_8_8.png
+007_8/train/good/007_8_9.png
+007_8/train/forge/007_8_4_Liquid Ecoflex.png
+007_8/train/forge/007_8_4_RTV.png
+007_8/train/forge/007_8_4_WoodGlue.png
+007_8/train/forge/007_8_9_Ecoflex 00-50.png
+007_8/train/forge/007_8_9_Gelatine.png
+007_8/train/forge/007_8_9_Latex.png
+007_8/train/forge/007_8_9_Liquid Ecoflex.png
+007_8/train/forge/007_8_9_RTV.png
+007_8/train/forge/007_8_9_WoodGlue.png
+007_8/test/good/007_8_0.png
+007_8/test/good/007_8_1.png
+007_8/test/good/007_8_2.png
+007_8/test/good/007_8_3.png
+007_8/test/good/007_8_4.png
+007_8/test/forge/007_8_0_Ecoflex 00-50.png
+007_8/test/forge/007_8_0_Gelatine.png
+007_8/test/forge/007_8_0_Latex.png
+007_8/test/forge/007_8_0_Liquid Ecoflex.png
+007_8/test/forge/007_8_0_RTV.png
+007_8/test/forge/007_8_0_WoodGlue.png
+007_8/test/forge/007_8_4_Ecoflex 00-50.png
+007_8/test/forge/007_8_4_Gelatine.png
+007_8/test/forge/007_8_4_Latex.png
+007_9/train/good/007_9_5.png
+007_9/train/good/007_9_6.png
+007_9/train/good/007_9_7.png
+007_9/train/good/007_9_8.png
+007_9/train/good/007_9_9.png
+007_9/train/forge/007_9_4_Liquid Ecoflex.png
+007_9/train/forge/007_9_4_RTV.png
+007_9/train/forge/007_9_4_WoodGlue.png
+007_9/train/forge/007_9_9_Ecoflex 00-50.png
+007_9/train/forge/007_9_9_Gelatine.png
+007_9/train/forge/007_9_9_Latex.png
+007_9/train/forge/007_9_9_Liquid Ecoflex.png
+007_9/train/forge/007_9_9_RTV.png
+007_9/train/forge/007_9_9_WoodGlue.png
+007_9/test/good/007_9_0.png
+007_9/test/good/007_9_1.png
+007_9/test/good/007_9_2.png
+007_9/test/good/007_9_3.png
+007_9/test/good/007_9_4.png
+007_9/test/forge/007_9_0_Ecoflex 00-50.png
+007_9/test/forge/007_9_0_Gelatine.png
+007_9/test/forge/007_9_0_Latex.png
+007_9/test/forge/007_9_0_Liquid Ecoflex.png
+007_9/test/forge/007_9_0_RTV.png
+007_9/test/forge/007_9_0_WoodGlue.png
+007_9/test/forge/007_9_4_Ecoflex 00-50.png
+007_9/test/forge/007_9_4_Gelatine.png
+007_9/test/forge/007_9_4_Latex.png
+008_0/train/good/008_0_5.png
+008_0/train/good/008_0_6.png
+008_0/train/good/008_0_7.png
+008_0/train/good/008_0_8.png
+008_0/train/good/008_0_9.png
+008_0/train/forge/008_0_4_Latex.png
+008_0/train/forge/008_0_4_WoodGlue.png
+008_0/train/forge/008_0_9_Ecoflex 00-50.png
+008_0/train/forge/008_0_9_Gelatine.png
+008_0/train/forge/008_0_9_Latex.png
+008_0/train/forge/008_0_9_WoodGlue.png
+008_0/test/good/008_0_0.png
+008_0/test/good/008_0_1.png
+008_0/test/good/008_0_2.png
+008_0/test/good/008_0_3.png
+008_0/test/good/008_0_4.png
+008_0/test/forge/008_0_0_Ecoflex 00-50.png
+008_0/test/forge/008_0_0_Gelatine.png
+008_0/test/forge/008_0_0_Latex.png
+008_0/test/forge/008_0_0_WoodGlue.png
+008_0/test/forge/008_0_4_Ecoflex 00-50.png
+008_0/test/forge/008_0_4_Gelatine.png
+008_1/train/good/008_1_5.png
+008_1/train/good/008_1_6.png
+008_1/train/good/008_1_7.png
+008_1/train/good/008_1_8.png
+008_1/train/good/008_1_9.png
+008_1/train/forge/008_1_4_Latex.png
+008_1/train/forge/008_1_4_WoodGlue.png
+008_1/train/forge/008_1_9_Ecoflex 00-50.png
+008_1/train/forge/008_1_9_Gelatine.png
+008_1/train/forge/008_1_9_Latex.png
+008_1/train/forge/008_1_9_WoodGlue.png
+008_1/test/good/008_1_0.png
+008_1/test/good/008_1_1.png
+008_1/test/good/008_1_2.png
+008_1/test/good/008_1_3.png
+008_1/test/good/008_1_4.png
+008_1/test/forge/008_1_0_Ecoflex 00-50.png
+008_1/test/forge/008_1_0_Gelatine.png
+008_1/test/forge/008_1_0_Latex.png
+008_1/test/forge/008_1_0_WoodGlue.png
+008_1/test/forge/008_1_4_Ecoflex 00-50.png
+008_1/test/forge/008_1_4_Gelatine.png
+008_2/train/good/008_2_5.png
+008_2/train/good/008_2_6.png
+008_2/train/good/008_2_7.png
+008_2/train/good/008_2_8.png
+008_2/train/good/008_2_9.png
+008_2/train/forge/008_2_4_Latex.png
+008_2/train/forge/008_2_4_WoodGlue.png
+008_2/train/forge/008_2_9_Ecoflex 00-50.png
+008_2/train/forge/008_2_9_Gelatine.png
+008_2/train/forge/008_2_9_Latex.png
+008_2/train/forge/008_2_9_WoodGlue.png
+008_2/test/good/008_2_0.png
+008_2/test/good/008_2_1.png
+008_2/test/good/008_2_2.png
+008_2/test/good/008_2_3.png
+008_2/test/good/008_2_4.png
+008_2/test/forge/008_2_0_Ecoflex 00-50.png
+008_2/test/forge/008_2_0_Gelatine.png
+008_2/test/forge/008_2_0_Latex.png
+008_2/test/forge/008_2_0_WoodGlue.png
+008_2/test/forge/008_2_4_Ecoflex 00-50.png
+008_2/test/forge/008_2_4_Gelatine.png
+008_3/train/good/008_3_5.png
+008_3/train/good/008_3_6.png
+008_3/train/good/008_3_7.png
+008_3/train/good/008_3_8.png
+008_3/train/good/008_3_9.png
+008_3/train/forge/008_3_4_Latex.png
+008_3/train/forge/008_3_4_WoodGlue.png
+008_3/train/forge/008_3_9_Ecoflex 00-50.png
+008_3/train/forge/008_3_9_Gelatine.png
+008_3/train/forge/008_3_9_Latex.png
+008_3/train/forge/008_3_9_WoodGlue.png
+008_3/test/good/008_3_0.png
+008_3/test/good/008_3_1.png
+008_3/test/good/008_3_2.png
+008_3/test/good/008_3_3.png
+008_3/test/good/008_3_4.png
+008_3/test/forge/008_3_0_Ecoflex 00-50.png
+008_3/test/forge/008_3_0_Gelatine.png
+008_3/test/forge/008_3_0_Latex.png
+008_3/test/forge/008_3_0_WoodGlue.png
+008_3/test/forge/008_3_4_Ecoflex 00-50.png
+008_3/test/forge/008_3_4_Gelatine.png
+008_4/train/good/008_4_5.png
+008_4/train/good/008_4_6.png
+008_4/train/good/008_4_7.png
+008_4/train/good/008_4_8.png
+008_4/train/good/008_4_9.png
+008_4/train/forge/008_4_4_Latex.png
+008_4/train/forge/008_4_4_WoodGlue.png
+008_4/train/forge/008_4_9_Ecoflex 00-50.png
+008_4/train/forge/008_4_9_Gelatine.png
+008_4/train/forge/008_4_9_Latex.png
+008_4/train/forge/008_4_9_WoodGlue.png
+008_4/test/good/008_4_0.png
+008_4/test/good/008_4_1.png
+008_4/test/good/008_4_2.png
+008_4/test/good/008_4_3.png
+008_4/test/good/008_4_4.png
+008_4/test/forge/008_4_0_Ecoflex 00-50.png
+008_4/test/forge/008_4_0_Gelatine.png
+008_4/test/forge/008_4_0_Latex.png
+008_4/test/forge/008_4_0_WoodGlue.png
+008_4/test/forge/008_4_4_Ecoflex 00-50.png
+008_4/test/forge/008_4_4_Gelatine.png
+008_5/train/good/008_5_5.png
+008_5/train/good/008_5_6.png
+008_5/train/good/008_5_7.png
+008_5/train/good/008_5_8.png
+008_5/train/good/008_5_9.png
+008_5/train/forge/008_5_4_Latex.png
+008_5/train/forge/008_5_4_WoodGlue.png
+008_5/train/forge/008_5_9_Ecoflex 00-50.png
+008_5/train/forge/008_5_9_Gelatine.png
+008_5/train/forge/008_5_9_Latex.png
+008_5/train/forge/008_5_9_WoodGlue.png
+008_5/test/good/008_5_0.png
+008_5/test/good/008_5_1.png
+008_5/test/good/008_5_2.png
+008_5/test/good/008_5_3.png
+008_5/test/good/008_5_4.png
+008_5/test/forge/008_5_0_Ecoflex 00-50.png
+008_5/test/forge/008_5_0_Gelatine.png
+008_5/test/forge/008_5_0_Latex.png
+008_5/test/forge/008_5_0_WoodGlue.png
+008_5/test/forge/008_5_4_Ecoflex 00-50.png
+008_5/test/forge/008_5_4_Gelatine.png
+008_6/train/good/008_6_5.png
+008_6/train/good/008_6_6.png
+008_6/train/good/008_6_7.png
+008_6/train/good/008_6_8.png
+008_6/train/good/008_6_9.png
+008_6/train/forge/008_6_4_Latex.png
+008_6/train/forge/008_6_4_WoodGlue.png
+008_6/train/forge/008_6_9_Ecoflex 00-50.png
+008_6/train/forge/008_6_9_Gelatine.png
+008_6/train/forge/008_6_9_Latex.png
+008_6/train/forge/008_6_9_WoodGlue.png
+008_6/test/good/008_6_0.png
+008_6/test/good/008_6_1.png
+008_6/test/good/008_6_2.png
+008_6/test/good/008_6_3.png
+008_6/test/good/008_6_4.png
+008_6/test/forge/008_6_0_Ecoflex 00-50.png
+008_6/test/forge/008_6_0_Gelatine.png
+008_6/test/forge/008_6_0_Latex.png
+008_6/test/forge/008_6_0_WoodGlue.png
+008_6/test/forge/008_6_4_Ecoflex 00-50.png
+008_6/test/forge/008_6_4_Gelatine.png
+008_7/train/good/008_7_5.png
+008_7/train/good/008_7_6.png
+008_7/train/good/008_7_7.png
+008_7/train/good/008_7_8.png
+008_7/train/good/008_7_9.png
+008_7/train/forge/008_7_4_Latex.png
+008_7/train/forge/008_7_4_WoodGlue.png
+008_7/train/forge/008_7_9_Ecoflex 00-50.png
+008_7/train/forge/008_7_9_Gelatine.png
+008_7/train/forge/008_7_9_Latex.png
+008_7/train/forge/008_7_9_WoodGlue.png
+008_7/test/good/008_7_0.png
+008_7/test/good/008_7_1.png
+008_7/test/good/008_7_2.png
+008_7/test/good/008_7_3.png
+008_7/test/good/008_7_4.png
+008_7/test/forge/008_7_0_Ecoflex 00-50.png
+008_7/test/forge/008_7_0_Gelatine.png
+008_7/test/forge/008_7_0_Latex.png
+008_7/test/forge/008_7_0_WoodGlue.png
+008_7/test/forge/008_7_4_Ecoflex 00-50.png
+008_7/test/forge/008_7_4_Gelatine.png
+008_8/train/good/008_8_5.png
+008_8/train/good/008_8_6.png
+008_8/train/good/008_8_7.png
+008_8/train/good/008_8_8.png
+008_8/train/good/008_8_9.png
+008_8/train/forge/008_8_4_Latex.png
+008_8/train/forge/008_8_4_WoodGlue.png
+008_8/train/forge/008_8_9_Ecoflex 00-50.png
+008_8/train/forge/008_8_9_Gelatine.png
+008_8/train/forge/008_8_9_Latex.png
+008_8/train/forge/008_8_9_WoodGlue.png
+008_8/test/good/008_8_0.png
+008_8/test/good/008_8_1.png
+008_8/test/good/008_8_2.png
+008_8/test/good/008_8_3.png
+008_8/test/good/008_8_4.png
+008_8/test/forge/008_8_0_Ecoflex 00-50.png
+008_8/test/forge/008_8_0_Gelatine.png
+008_8/test/forge/008_8_0_Latex.png
+008_8/test/forge/008_8_0_WoodGlue.png
+008_8/test/forge/008_8_4_Ecoflex 00-50.png
+008_8/test/forge/008_8_4_Gelatine.png
+008_9/train/good/008_9_5.png
+008_9/train/good/008_9_6.png
+008_9/train/good/008_9_7.png
+008_9/train/good/008_9_8.png
+008_9/train/good/008_9_9.png
+008_9/train/forge/008_9_4_Latex.png
+008_9/train/forge/008_9_4_WoodGlue.png
+008_9/train/forge/008_9_9_Ecoflex 00-50.png
+008_9/train/forge/008_9_9_Gelatine.png
+008_9/train/forge/008_9_9_Latex.png
+008_9/train/forge/008_9_9_WoodGlue.png
+008_9/test/good/008_9_0.png
+008_9/test/good/008_9_1.png
+008_9/test/good/008_9_2.png
+008_9/test/good/008_9_3.png
+008_9/test/good/008_9_4.png
+008_9/test/forge/008_9_0_Ecoflex 00-50.png
+008_9/test/forge/008_9_0_Gelatine.png
+008_9/test/forge/008_9_0_Latex.png
+008_9/test/forge/008_9_0_WoodGlue.png
+008_9/test/forge/008_9_4_Ecoflex 00-50.png
+008_9/test/forge/008_9_4_Gelatine.png
+009_0/train/good/009_0_5.png
+009_0/train/good/009_0_6.png
+009_0/train/good/009_0_7.png
+009_0/train/good/009_0_8.png
+009_0/train/good/009_0_9.png
+009_0/train/forge/009_0_4_Liquid Ecoflex.png
+009_0/train/forge/009_0_4_RTV.png
+009_0/train/forge/009_0_4_WoodGlue.png
+009_0/train/forge/009_0_9_Ecoflex 00-50.png
+009_0/train/forge/009_0_9_Gelatine.png
+009_0/train/forge/009_0_9_Latex.png
+009_0/train/forge/009_0_9_Liquid Ecoflex.png
+009_0/train/forge/009_0_9_RTV.png
+009_0/train/forge/009_0_9_WoodGlue.png
+009_0/test/good/009_0_0.png
+009_0/test/good/009_0_1.png
+009_0/test/good/009_0_2.png
+009_0/test/good/009_0_3.png
+009_0/test/good/009_0_4.png
+009_0/test/forge/009_0_0_Ecoflex 00-50.png
+009_0/test/forge/009_0_0_Gelatine.png
+009_0/test/forge/009_0_0_Latex.png
+009_0/test/forge/009_0_0_Liquid Ecoflex.png
+009_0/test/forge/009_0_0_RTV.png
+009_0/test/forge/009_0_0_WoodGlue.png
+009_0/test/forge/009_0_4_Ecoflex 00-50.png
+009_0/test/forge/009_0_4_Gelatine.png
+009_0/test/forge/009_0_4_Latex.png
+009_1/train/good/009_1_5.png
+009_1/train/good/009_1_6.png
+009_1/train/good/009_1_7.png
+009_1/train/good/009_1_8.png
+009_1/train/good/009_1_9.png
+009_1/train/forge/009_1_4_Liquid Ecoflex.png
+009_1/train/forge/009_1_4_RTV.png
+009_1/train/forge/009_1_4_WoodGlue.png
+009_1/train/forge/009_1_9_Ecoflex 00-50.png
+009_1/train/forge/009_1_9_Gelatine.png
+009_1/train/forge/009_1_9_Latex.png
+009_1/train/forge/009_1_9_Liquid Ecoflex.png
+009_1/train/forge/009_1_9_RTV.png
+009_1/train/forge/009_1_9_WoodGlue.png
+009_1/test/good/009_1_0.png
+009_1/test/good/009_1_1.png
+009_1/test/good/009_1_2.png
+009_1/test/good/009_1_3.png
+009_1/test/good/009_1_4.png
+009_1/test/forge/009_1_0_Ecoflex 00-50.png
+009_1/test/forge/009_1_0_Gelatine.png
+009_1/test/forge/009_1_0_Latex.png
+009_1/test/forge/009_1_0_Liquid Ecoflex.png
+009_1/test/forge/009_1_0_RTV.png
+009_1/test/forge/009_1_0_WoodGlue.png
+009_1/test/forge/009_1_4_Ecoflex 00-50.png
+009_1/test/forge/009_1_4_Gelatine.png
+009_1/test/forge/009_1_4_Latex.png
+009_2/train/good/009_2_5.png
+009_2/train/good/009_2_6.png
+009_2/train/good/009_2_7.png
+009_2/train/good/009_2_8.png
+009_2/train/good/009_2_9.png
+009_2/train/forge/009_2_4_Liquid Ecoflex.png
+009_2/train/forge/009_2_4_RTV.png
+009_2/train/forge/009_2_4_WoodGlue.png
+009_2/train/forge/009_2_9_Ecoflex 00-50.png
+009_2/train/forge/009_2_9_Gelatine.png
+009_2/train/forge/009_2_9_Latex.png
+009_2/train/forge/009_2_9_Liquid Ecoflex.png
+009_2/train/forge/009_2_9_RTV.png
+009_2/train/forge/009_2_9_WoodGlue.png
+009_2/test/good/009_2_0.png
+009_2/test/good/009_2_1.png
+009_2/test/good/009_2_2.png
+009_2/test/good/009_2_3.png
+009_2/test/good/009_2_4.png
+009_2/test/forge/009_2_0_Ecoflex 00-50.png
+009_2/test/forge/009_2_0_Gelatine.png
+009_2/test/forge/009_2_0_Latex.png
+009_2/test/forge/009_2_0_Liquid Ecoflex.png
+009_2/test/forge/009_2_0_RTV.png
+009_2/test/forge/009_2_0_WoodGlue.png
+009_2/test/forge/009_2_4_Ecoflex 00-50.png
+009_2/test/forge/009_2_4_Gelatine.png
+009_2/test/forge/009_2_4_Latex.png
+009_3/train/good/009_3_5.png
+009_3/train/good/009_3_6.png
+009_3/train/good/009_3_7.png
+009_3/train/good/009_3_8.png
+009_3/train/good/009_3_9.png
+009_3/train/forge/009_3_4_Liquid Ecoflex.png
+009_3/train/forge/009_3_4_RTV.png
+009_3/train/forge/009_3_4_WoodGlue.png
+009_3/train/forge/009_3_9_Ecoflex 00-50.png
+009_3/train/forge/009_3_9_Gelatine.png
+009_3/train/forge/009_3_9_Latex.png
+009_3/train/forge/009_3_9_Liquid Ecoflex.png
+009_3/train/forge/009_3_9_RTV.png
+009_3/train/forge/009_3_9_WoodGlue.png
+009_3/test/good/009_3_0.png
+009_3/test/good/009_3_1.png
+009_3/test/good/009_3_2.png
+009_3/test/good/009_3_3.png
+009_3/test/good/009_3_4.png
+009_3/test/forge/009_3_0_Ecoflex 00-50.png
+009_3/test/forge/009_3_0_Gelatine.png
+009_3/test/forge/009_3_0_Latex.png
+009_3/test/forge/009_3_0_Liquid Ecoflex.png
+009_3/test/forge/009_3_0_RTV.png
+009_3/test/forge/009_3_0_WoodGlue.png
+009_3/test/forge/009_3_4_Ecoflex 00-50.png
+009_3/test/forge/009_3_4_Gelatine.png
+009_3/test/forge/009_3_4_Latex.png
+009_4/train/good/009_4_5.png
+009_4/train/good/009_4_6.png
+009_4/train/good/009_4_7.png
+009_4/train/good/009_4_8.png
+009_4/train/good/009_4_9.png
+009_4/train/forge/009_4_4_Liquid Ecoflex.png
+009_4/train/forge/009_4_4_RTV.png
+009_4/train/forge/009_4_4_WoodGlue.png
+009_4/train/forge/009_4_9_Ecoflex 00-50.png
+009_4/train/forge/009_4_9_Gelatine.png
+009_4/train/forge/009_4_9_Latex.png
+009_4/train/forge/009_4_9_Liquid Ecoflex.png
+009_4/train/forge/009_4_9_RTV.png
+009_4/train/forge/009_4_9_WoodGlue.png
+009_4/test/good/009_4_0.png
+009_4/test/good/009_4_1.png
+009_4/test/good/009_4_2.png
+009_4/test/good/009_4_3.png
+009_4/test/good/009_4_4.png
+009_4/test/forge/009_4_0_Ecoflex 00-50.png
+009_4/test/forge/009_4_0_Gelatine.png
+009_4/test/forge/009_4_0_Latex.png
+009_4/test/forge/009_4_0_Liquid Ecoflex.png
+009_4/test/forge/009_4_0_RTV.png
+009_4/test/forge/009_4_0_WoodGlue.png
+009_4/test/forge/009_4_4_Ecoflex 00-50.png
+009_4/test/forge/009_4_4_Gelatine.png
+009_4/test/forge/009_4_4_Latex.png
+009_5/train/good/009_5_5.png
+009_5/train/good/009_5_6.png
+009_5/train/good/009_5_7.png
+009_5/train/good/009_5_8.png
+009_5/train/good/009_5_9.png
+009_5/train/forge/009_5_4_Liquid Ecoflex.png
+009_5/train/forge/009_5_4_RTV.png
+009_5/train/forge/009_5_4_WoodGlue.png
+009_5/train/forge/009_5_9_Ecoflex 00-50.png
+009_5/train/forge/009_5_9_Gelatine.png
+009_5/train/forge/009_5_9_Latex.png
+009_5/train/forge/009_5_9_Liquid Ecoflex.png
+009_5/train/forge/009_5_9_RTV.png
+009_5/train/forge/009_5_9_WoodGlue.png
+009_5/test/good/009_5_0.png
+009_5/test/good/009_5_1.png
+009_5/test/good/009_5_2.png
+009_5/test/good/009_5_3.png
+009_5/test/good/009_5_4.png
+009_5/test/forge/009_5_0_Ecoflex 00-50.png
+009_5/test/forge/009_5_0_Gelatine.png
+009_5/test/forge/009_5_0_Latex.png
+009_5/test/forge/009_5_0_Liquid Ecoflex.png
+009_5/test/forge/009_5_0_RTV.png
+009_5/test/forge/009_5_0_WoodGlue.png
+009_5/test/forge/009_5_4_Ecoflex 00-50.png
+009_5/test/forge/009_5_4_Gelatine.png
+009_5/test/forge/009_5_4_Latex.png
+009_6/train/good/009_6_5.png
+009_6/train/good/009_6_6.png
+009_6/train/good/009_6_7.png
+009_6/train/good/009_6_8.png
+009_6/train/good/009_6_9.png
+009_6/train/forge/009_6_4_Liquid Ecoflex.png
+009_6/train/forge/009_6_4_RTV.png
+009_6/train/forge/009_6_4_WoodGlue.png
+009_6/train/forge/009_6_9_Ecoflex 00-50.png
+009_6/train/forge/009_6_9_Gelatine.png
+009_6/train/forge/009_6_9_Latex.png
+009_6/train/forge/009_6_9_Liquid Ecoflex.png
+009_6/train/forge/009_6_9_RTV.png
+009_6/train/forge/009_6_9_WoodGlue.png
+009_6/test/good/009_6_0.png
+009_6/test/good/009_6_1.png
+009_6/test/good/009_6_2.png
+009_6/test/good/009_6_3.png
+009_6/test/good/009_6_4.png
+009_6/test/forge/009_6_0_Ecoflex 00-50.png
+009_6/test/forge/009_6_0_Gelatine.png
+009_6/test/forge/009_6_0_Latex.png
+009_6/test/forge/009_6_0_Liquid Ecoflex.png
+009_6/test/forge/009_6_0_RTV.png
+009_6/test/forge/009_6_0_WoodGlue.png
+009_6/test/forge/009_6_4_Ecoflex 00-50.png
+009_6/test/forge/009_6_4_Gelatine.png
+009_6/test/forge/009_6_4_Latex.png
+009_7/train/good/009_7_5.png
+009_7/train/good/009_7_6.png
+009_7/train/good/009_7_7.png
+009_7/train/good/009_7_8.png
+009_7/train/good/009_7_9.png
+009_7/train/forge/009_7_4_Liquid Ecoflex.png
+009_7/train/forge/009_7_4_RTV.png
+009_7/train/forge/009_7_4_WoodGlue.png
+009_7/train/forge/009_7_9_Ecoflex 00-50.png
+009_7/train/forge/009_7_9_Gelatine.png
+009_7/train/forge/009_7_9_Latex.png
+009_7/train/forge/009_7_9_Liquid Ecoflex.png
+009_7/train/forge/009_7_9_RTV.png
+009_7/train/forge/009_7_9_WoodGlue.png
+009_7/test/good/009_7_0.png
+009_7/test/good/009_7_1.png
+009_7/test/good/009_7_2.png
+009_7/test/good/009_7_3.png
+009_7/test/good/009_7_4.png
+009_7/test/forge/009_7_0_Ecoflex 00-50.png
+009_7/test/forge/009_7_0_Gelatine.png
+009_7/test/forge/009_7_0_Latex.png
+009_7/test/forge/009_7_0_Liquid Ecoflex.png
+009_7/test/forge/009_7_0_RTV.png
+009_7/test/forge/009_7_0_WoodGlue.png
+009_7/test/forge/009_7_4_Ecoflex 00-50.png
+009_7/test/forge/009_7_4_Gelatine.png
+009_7/test/forge/009_7_4_Latex.png
+009_8/train/good/009_8_5.png
+009_8/train/good/009_8_6.png
+009_8/train/good/009_8_7.png
+009_8/train/good/009_8_8.png
+009_8/train/good/009_8_9.png
+009_8/train/forge/009_8_4_Liquid Ecoflex.png
+009_8/train/forge/009_8_4_RTV.png
+009_8/train/forge/009_8_4_WoodGlue.png
+009_8/train/forge/009_8_9_Ecoflex 00-50.png
+009_8/train/forge/009_8_9_Gelatine.png
+009_8/train/forge/009_8_9_Latex.png
+009_8/train/forge/009_8_9_Liquid Ecoflex.png
+009_8/train/forge/009_8_9_RTV.png
+009_8/train/forge/009_8_9_WoodGlue.png
+009_8/test/good/009_8_0.png
+009_8/test/good/009_8_1.png
+009_8/test/good/009_8_2.png
+009_8/test/good/009_8_3.png
+009_8/test/good/009_8_4.png
+009_8/test/forge/009_8_0_Ecoflex 00-50.png
+009_8/test/forge/009_8_0_Gelatine.png
+009_8/test/forge/009_8_0_Latex.png
+009_8/test/forge/009_8_0_Liquid Ecoflex.png
+009_8/test/forge/009_8_0_RTV.png
+009_8/test/forge/009_8_0_WoodGlue.png
+009_8/test/forge/009_8_4_Ecoflex 00-50.png
+009_8/test/forge/009_8_4_Gelatine.png
+009_8/test/forge/009_8_4_Latex.png
+009_9/train/good/009_9_5.png
+009_9/train/good/009_9_6.png
+009_9/train/good/009_9_7.png
+009_9/train/good/009_9_8.png
+009_9/train/good/009_9_9.png
+009_9/train/forge/009_9_4_Liquid Ecoflex.png
+009_9/train/forge/009_9_4_RTV.png
+009_9/train/forge/009_9_4_WoodGlue.png
+009_9/train/forge/009_9_9_Ecoflex 00-50.png
+009_9/train/forge/009_9_9_Gelatine.png
+009_9/train/forge/009_9_9_Latex.png
+009_9/train/forge/009_9_9_Liquid Ecoflex.png
+009_9/train/forge/009_9_9_RTV.png
+009_9/train/forge/009_9_9_WoodGlue.png
+009_9/test/good/009_9_0.png
+009_9/test/good/009_9_1.png
+009_9/test/good/009_9_2.png
+009_9/test/good/009_9_3.png
+009_9/test/good/009_9_4.png
+009_9/test/forge/009_9_0_Ecoflex 00-50.png
+009_9/test/forge/009_9_0_Gelatine.png
+009_9/test/forge/009_9_0_Latex.png
+009_9/test/forge/009_9_0_Liquid Ecoflex.png
+009_9/test/forge/009_9_0_RTV.png
+009_9/test/forge/009_9_0_WoodGlue.png
+009_9/test/forge/009_9_4_Ecoflex 00-50.png
+009_9/test/forge/009_9_4_Gelatine.png
+009_9/test/forge/009_9_4_Latex.png
+010_0/train/good/010_0_5.png
+010_0/train/good/010_0_6.png
+010_0/train/good/010_0_7.png
+010_0/train/good/010_0_8.png
+010_0/train/good/010_0_9.png
+010_0/train/forge/010_0_4_Latex.png
+010_0/train/forge/010_0_4_WoodGlue.png
+010_0/train/forge/010_0_9_Ecoflex 00-50.png
+010_0/train/forge/010_0_9_Gelatine.png
+010_0/train/forge/010_0_9_Latex.png
+010_0/train/forge/010_0_9_WoodGlue.png
+010_0/test/good/010_0_0.png
+010_0/test/good/010_0_1.png
+010_0/test/good/010_0_2.png
+010_0/test/good/010_0_3.png
+010_0/test/good/010_0_4.png
+010_0/test/forge/010_0_0_Ecoflex 00-50.png
+010_0/test/forge/010_0_0_Gelatine.png
+010_0/test/forge/010_0_0_Latex.png
+010_0/test/forge/010_0_0_WoodGlue.png
+010_0/test/forge/010_0_4_Ecoflex 00-50.png
+010_0/test/forge/010_0_4_Gelatine.png
+010_1/train/good/010_1_5.png
+010_1/train/good/010_1_6.png
+010_1/train/good/010_1_7.png
+010_1/train/good/010_1_8.png
+010_1/train/good/010_1_9.png
+010_1/train/forge/010_1_4_Latex.png
+010_1/train/forge/010_1_4_WoodGlue.png
+010_1/train/forge/010_1_9_Ecoflex 00-50.png
+010_1/train/forge/010_1_9_Gelatine.png
+010_1/train/forge/010_1_9_Latex.png
+010_1/train/forge/010_1_9_WoodGlue.png
+010_1/test/good/010_1_0.png
+010_1/test/good/010_1_1.png
+010_1/test/good/010_1_2.png
+010_1/test/good/010_1_3.png
+010_1/test/good/010_1_4.png
+010_1/test/forge/010_1_0_Ecoflex 00-50.png
+010_1/test/forge/010_1_0_Gelatine.png
+010_1/test/forge/010_1_0_Latex.png
+010_1/test/forge/010_1_0_WoodGlue.png
+010_1/test/forge/010_1_4_Ecoflex 00-50.png
+010_1/test/forge/010_1_4_Gelatine.png
+010_2/train/good/010_2_5.png
+010_2/train/good/010_2_6.png
+010_2/train/good/010_2_7.png
+010_2/train/good/010_2_8.png
+010_2/train/good/010_2_9.png
+010_2/train/forge/010_2_4_Latex.png
+010_2/train/forge/010_2_4_WoodGlue.png
+010_2/train/forge/010_2_9_Ecoflex 00-50.png
+010_2/train/forge/010_2_9_Gelatine.png
+010_2/train/forge/010_2_9_Latex.png
+010_2/train/forge/010_2_9_WoodGlue.png
+010_2/test/good/010_2_0.png
+010_2/test/good/010_2_1.png
+010_2/test/good/010_2_2.png
+010_2/test/good/010_2_3.png
+010_2/test/good/010_2_4.png
+010_2/test/forge/010_2_0_Ecoflex 00-50.png
+010_2/test/forge/010_2_0_Gelatine.png
+010_2/test/forge/010_2_0_Latex.png
+010_2/test/forge/010_2_0_WoodGlue.png
+010_2/test/forge/010_2_4_Ecoflex 00-50.png
+010_2/test/forge/010_2_4_Gelatine.png
+010_3/train/good/010_3_5.png
+010_3/train/good/010_3_6.png
+010_3/train/good/010_3_7.png
+010_3/train/good/010_3_8.png
+010_3/train/good/010_3_9.png
+010_3/train/forge/010_3_4_Latex.png
+010_3/train/forge/010_3_4_WoodGlue.png
+010_3/train/forge/010_3_9_Ecoflex 00-50.png
+010_3/train/forge/010_3_9_Gelatine.png
+010_3/train/forge/010_3_9_Latex.png
+010_3/train/forge/010_3_9_WoodGlue.png
+010_3/test/good/010_3_0.png
+010_3/test/good/010_3_1.png
+010_3/test/good/010_3_2.png
+010_3/test/good/010_3_3.png
+010_3/test/good/010_3_4.png
+010_3/test/forge/010_3_0_Ecoflex 00-50.png
+010_3/test/forge/010_3_0_Gelatine.png
+010_3/test/forge/010_3_0_Latex.png
+010_3/test/forge/010_3_0_WoodGlue.png
+010_3/test/forge/010_3_4_Ecoflex 00-50.png
+010_3/test/forge/010_3_4_Gelatine.png
+010_4/train/good/010_4_5.png
+010_4/train/good/010_4_6.png
+010_4/train/good/010_4_7.png
+010_4/train/good/010_4_8.png
+010_4/train/good/010_4_9.png
+010_4/train/forge/010_4_4_Latex.png
+010_4/train/forge/010_4_4_WoodGlue.png
+010_4/train/forge/010_4_9_Ecoflex 00-50.png
+010_4/train/forge/010_4_9_Gelatine.png
+010_4/train/forge/010_4_9_Latex.png
+010_4/train/forge/010_4_9_WoodGlue.png
+010_4/test/good/010_4_0.png
+010_4/test/good/010_4_1.png
+010_4/test/good/010_4_2.png
+010_4/test/good/010_4_3.png
+010_4/test/good/010_4_4.png
+010_4/test/forge/010_4_0_Ecoflex 00-50.png
+010_4/test/forge/010_4_0_Gelatine.png
+010_4/test/forge/010_4_0_Latex.png
+010_4/test/forge/010_4_0_WoodGlue.png
+010_4/test/forge/010_4_4_Ecoflex 00-50.png
+010_4/test/forge/010_4_4_Gelatine.png
+010_5/train/good/010_5_5.png
+010_5/train/good/010_5_6.png
+010_5/train/good/010_5_7.png
+010_5/train/good/010_5_8.png
+010_5/train/good/010_5_9.png
+010_5/train/forge/010_5_4_Latex.png
+010_5/train/forge/010_5_4_WoodGlue.png
+010_5/train/forge/010_5_9_Ecoflex 00-50.png
+010_5/train/forge/010_5_9_Gelatine.png
+010_5/train/forge/010_5_9_Latex.png
+010_5/train/forge/010_5_9_WoodGlue.png
+010_5/test/good/010_5_0.png
+010_5/test/good/010_5_1.png
+010_5/test/good/010_5_2.png
+010_5/test/good/010_5_3.png
+010_5/test/good/010_5_4.png
+010_5/test/forge/010_5_0_Ecoflex 00-50.png
+010_5/test/forge/010_5_0_Gelatine.png
+010_5/test/forge/010_5_0_Latex.png
+010_5/test/forge/010_5_0_WoodGlue.png
+010_5/test/forge/010_5_4_Ecoflex 00-50.png
+010_5/test/forge/010_5_4_Gelatine.png
+010_6/train/good/010_6_5.png
+010_6/train/good/010_6_6.png
+010_6/train/good/010_6_7.png
+010_6/train/good/010_6_8.png
+010_6/train/good/010_6_9.png
+010_6/train/forge/010_6_4_Latex.png
+010_6/train/forge/010_6_4_WoodGlue.png
+010_6/train/forge/010_6_9_Ecoflex 00-50.png
+010_6/train/forge/010_6_9_Gelatine.png
+010_6/train/forge/010_6_9_Latex.png
+010_6/train/forge/010_6_9_WoodGlue.png
+010_6/test/good/010_6_0.png
+010_6/test/good/010_6_1.png
+010_6/test/good/010_6_2.png
+010_6/test/good/010_6_3.png
+010_6/test/good/010_6_4.png
+010_6/test/forge/010_6_0_Ecoflex 00-50.png
+010_6/test/forge/010_6_0_Gelatine.png
+010_6/test/forge/010_6_0_Latex.png
+010_6/test/forge/010_6_0_WoodGlue.png
+010_6/test/forge/010_6_4_Ecoflex 00-50.png
+010_6/test/forge/010_6_4_Gelatine.png
+010_7/train/good/010_7_5.png
+010_7/train/good/010_7_6.png
+010_7/train/good/010_7_7.png
+010_7/train/good/010_7_8.png
+010_7/train/good/010_7_9.png
+010_7/train/forge/010_7_4_Latex.png
+010_7/train/forge/010_7_4_WoodGlue.png
+010_7/train/forge/010_7_9_Ecoflex 00-50.png
+010_7/train/forge/010_7_9_Gelatine.png
+010_7/train/forge/010_7_9_Latex.png
+010_7/train/forge/010_7_9_WoodGlue.png
+010_7/test/good/010_7_0.png
+010_7/test/good/010_7_1.png
+010_7/test/good/010_7_2.png
+010_7/test/good/010_7_3.png
+010_7/test/good/010_7_4.png
+010_7/test/forge/010_7_0_Ecoflex 00-50.png
+010_7/test/forge/010_7_0_Gelatine.png
+010_7/test/forge/010_7_0_Latex.png
+010_7/test/forge/010_7_0_WoodGlue.png
+010_7/test/forge/010_7_4_Ecoflex 00-50.png
+010_7/test/forge/010_7_4_Gelatine.png
+010_8/train/good/010_8_5.png
+010_8/train/good/010_8_6.png
+010_8/train/good/010_8_7.png
+010_8/train/good/010_8_8.png
+010_8/train/good/010_8_9.png
+010_8/train/forge/010_8_4_Latex.png
+010_8/train/forge/010_8_4_WoodGlue.png
+010_8/train/forge/010_8_9_Ecoflex 00-50.png
+010_8/train/forge/010_8_9_Gelatine.png
+010_8/train/forge/010_8_9_Latex.png
+010_8/train/forge/010_8_9_WoodGlue.png
+010_8/test/good/010_8_0.png
+010_8/test/good/010_8_1.png
+010_8/test/good/010_8_2.png
+010_8/test/good/010_8_3.png
+010_8/test/good/010_8_4.png
+010_8/test/forge/010_8_0_Ecoflex 00-50.png
+010_8/test/forge/010_8_0_Gelatine.png
+010_8/test/forge/010_8_0_Latex.png
+010_8/test/forge/010_8_0_WoodGlue.png
+010_8/test/forge/010_8_4_Ecoflex 00-50.png
+010_8/test/forge/010_8_4_Gelatine.png
+010_9/train/good/010_9_5.png
+010_9/train/good/010_9_6.png
+010_9/train/good/010_9_7.png
+010_9/train/good/010_9_8.png
+010_9/train/good/010_9_9.png
+010_9/train/forge/010_9_4_Latex.png
+010_9/train/forge/010_9_4_WoodGlue.png
+010_9/train/forge/010_9_9_Ecoflex 00-50.png
+010_9/train/forge/010_9_9_Gelatine.png
+010_9/train/forge/010_9_9_Latex.png
+010_9/train/forge/010_9_9_WoodGlue.png
+010_9/test/good/010_9_0.png
+010_9/test/good/010_9_1.png
+010_9/test/good/010_9_2.png
+010_9/test/good/010_9_3.png
+010_9/test/good/010_9_4.png
+010_9/test/forge/010_9_0_Ecoflex 00-50.png
+010_9/test/forge/010_9_0_Gelatine.png
+010_9/test/forge/010_9_0_Latex.png
+010_9/test/forge/010_9_0_WoodGlue.png
+010_9/test/forge/010_9_4_Ecoflex 00-50.png
+010_9/test/forge/010_9_4_Gelatine.png
+012_0/train/good/012_0_5.png
+012_0/train/good/012_0_6.png
+012_0/train/good/012_0_7.png
+012_0/train/good/012_0_8.png
+012_0/train/good/012_0_9.png
+012_0/train/forge/012_0_4_Latex.png
+012_0/train/forge/012_0_4_WoodGlue.png
+012_0/train/forge/012_0_9_Ecoflex 00-50.png
+012_0/train/forge/012_0_9_Gelatine.png
+012_0/train/forge/012_0_9_Latex.png
+012_0/train/forge/012_0_9_WoodGlue.png
+012_0/test/good/012_0_0.png
+012_0/test/good/012_0_1.png
+012_0/test/good/012_0_2.png
+012_0/test/good/012_0_3.png
+012_0/test/good/012_0_4.png
+012_0/test/forge/012_0_0_Ecoflex 00-50.png
+012_0/test/forge/012_0_0_Gelatine.png
+012_0/test/forge/012_0_0_Latex.png
+012_0/test/forge/012_0_0_WoodGlue.png
+012_0/test/forge/012_0_4_Ecoflex 00-50.png
+012_0/test/forge/012_0_4_Gelatine.png
+012_1/train/good/012_1_5.png
+012_1/train/good/012_1_6.png
+012_1/train/good/012_1_7.png
+012_1/train/good/012_1_8.png
+012_1/train/good/012_1_9.png
+012_1/train/forge/012_1_4_Latex.png
+012_1/train/forge/012_1_4_WoodGlue.png
+012_1/train/forge/012_1_9_Ecoflex 00-50.png
+012_1/train/forge/012_1_9_Gelatine.png
+012_1/train/forge/012_1_9_Latex.png
+012_1/train/forge/012_1_9_WoodGlue.png
+012_1/test/good/012_1_0.png
+012_1/test/good/012_1_1.png
+012_1/test/good/012_1_2.png
+012_1/test/good/012_1_3.png
+012_1/test/good/012_1_4.png
+012_1/test/forge/012_1_0_Ecoflex 00-50.png
+012_1/test/forge/012_1_0_Gelatine.png
+012_1/test/forge/012_1_0_Latex.png
+012_1/test/forge/012_1_0_WoodGlue.png
+012_1/test/forge/012_1_4_Ecoflex 00-50.png
+012_1/test/forge/012_1_4_Gelatine.png
+012_2/train/good/012_2_5.png
+012_2/train/good/012_2_6.png
+012_2/train/good/012_2_7.png
+012_2/train/good/012_2_8.png
+012_2/train/good/012_2_9.png
+012_2/train/forge/012_2_4_Latex.png
+012_2/train/forge/012_2_4_WoodGlue.png
+012_2/train/forge/012_2_9_Ecoflex 00-50.png
+012_2/train/forge/012_2_9_Gelatine.png
+012_2/train/forge/012_2_9_Latex.png
+012_2/train/forge/012_2_9_WoodGlue.png
+012_2/test/good/012_2_0.png
+012_2/test/good/012_2_1.png
+012_2/test/good/012_2_2.png
+012_2/test/good/012_2_3.png
+012_2/test/good/012_2_4.png
+012_2/test/forge/012_2_0_Ecoflex 00-50.png
+012_2/test/forge/012_2_0_Gelatine.png
+012_2/test/forge/012_2_0_Latex.png
+012_2/test/forge/012_2_0_WoodGlue.png
+012_2/test/forge/012_2_4_Ecoflex 00-50.png
+012_2/test/forge/012_2_4_Gelatine.png
+012_3/train/good/012_3_5.png
+012_3/train/good/012_3_6.png
+012_3/train/good/012_3_7.png
+012_3/train/good/012_3_8.png
+012_3/train/good/012_3_9.png
+012_3/train/forge/012_3_4_Latex.png
+012_3/train/forge/012_3_4_WoodGlue.png
+012_3/train/forge/012_3_9_Ecoflex 00-50.png
+012_3/train/forge/012_3_9_Gelatine.png
+012_3/train/forge/012_3_9_Latex.png
+012_3/train/forge/012_3_9_WoodGlue.png
+012_3/test/good/012_3_0.png
+012_3/test/good/012_3_1.png
+012_3/test/good/012_3_2.png
+012_3/test/good/012_3_3.png
+012_3/test/good/012_3_4.png
+012_3/test/forge/012_3_0_Ecoflex 00-50.png
+012_3/test/forge/012_3_0_Gelatine.png
+012_3/test/forge/012_3_0_Latex.png
+012_3/test/forge/012_3_0_WoodGlue.png
+012_3/test/forge/012_3_4_Ecoflex 00-50.png
+012_3/test/forge/012_3_4_Gelatine.png
+012_4/train/good/012_4_5.png
+012_4/train/good/012_4_6.png
+012_4/train/good/012_4_7.png
+012_4/train/good/012_4_8.png
+012_4/train/good/012_4_9.png
+012_4/train/forge/012_4_4_Latex.png
+012_4/train/forge/012_4_4_WoodGlue.png
+012_4/train/forge/012_4_9_Ecoflex 00-50.png
+012_4/train/forge/012_4_9_Gelatine.png
+012_4/train/forge/012_4_9_Latex.png
+012_4/train/forge/012_4_9_WoodGlue.png
+012_4/test/good/012_4_0.png
+012_4/test/good/012_4_1.png
+012_4/test/good/012_4_2.png
+012_4/test/good/012_4_3.png
+012_4/test/good/012_4_4.png
+012_4/test/forge/012_4_0_Ecoflex 00-50.png
+012_4/test/forge/012_4_0_Gelatine.png
+012_4/test/forge/012_4_0_Latex.png
+012_4/test/forge/012_4_0_WoodGlue.png
+012_4/test/forge/012_4_4_Ecoflex 00-50.png
+012_4/test/forge/012_4_4_Gelatine.png
+012_5/train/good/012_5_5.png
+012_5/train/good/012_5_6.png
+012_5/train/good/012_5_7.png
+012_5/train/good/012_5_8.png
+012_5/train/good/012_5_9.png
+012_5/train/forge/012_5_4_Latex.png
+012_5/train/forge/012_5_4_WoodGlue.png
+012_5/train/forge/012_5_9_Ecoflex 00-50.png
+012_5/train/forge/012_5_9_Gelatine.png
+012_5/train/forge/012_5_9_Latex.png
+012_5/train/forge/012_5_9_WoodGlue.png
+012_5/test/good/012_5_0.png
+012_5/test/good/012_5_1.png
+012_5/test/good/012_5_2.png
+012_5/test/good/012_5_3.png
+012_5/test/good/012_5_4.png
+012_5/test/forge/012_5_0_Ecoflex 00-50.png
+012_5/test/forge/012_5_0_Gelatine.png
+012_5/test/forge/012_5_0_Latex.png
+012_5/test/forge/012_5_0_WoodGlue.png
+012_5/test/forge/012_5_4_Ecoflex 00-50.png
+012_5/test/forge/012_5_4_Gelatine.png
+012_6/train/good/012_6_5.png
+012_6/train/good/012_6_6.png
+012_6/train/good/012_6_7.png
+012_6/train/good/012_6_8.png
+012_6/train/good/012_6_9.png
+012_6/train/forge/012_6_4_Latex.png
+012_6/train/forge/012_6_4_WoodGlue.png
+012_6/train/forge/012_6_9_Ecoflex 00-50.png
+012_6/train/forge/012_6_9_Gelatine.png
+012_6/train/forge/012_6_9_Latex.png
+012_6/train/forge/012_6_9_WoodGlue.png
+012_6/test/good/012_6_0.png
+012_6/test/good/012_6_1.png
+012_6/test/good/012_6_2.png
+012_6/test/good/012_6_3.png
+012_6/test/good/012_6_4.png
+012_6/test/forge/012_6_0_Ecoflex 00-50.png
+012_6/test/forge/012_6_0_Gelatine.png
+012_6/test/forge/012_6_0_Latex.png
+012_6/test/forge/012_6_0_WoodGlue.png
+012_6/test/forge/012_6_4_Ecoflex 00-50.png
+012_6/test/forge/012_6_4_Gelatine.png
+012_7/train/good/012_7_5.png
+012_7/train/good/012_7_6.png
+012_7/train/good/012_7_7.png
+012_7/train/good/012_7_8.png
+012_7/train/good/012_7_9.png
+012_7/train/forge/012_7_4_Latex.png
+012_7/train/forge/012_7_4_WoodGlue.png
+012_7/train/forge/012_7_9_Ecoflex 00-50.png
+012_7/train/forge/012_7_9_Gelatine.png
+012_7/train/forge/012_7_9_Latex.png
+012_7/train/forge/012_7_9_WoodGlue.png
+012_7/test/good/012_7_0.png
+012_7/test/good/012_7_1.png
+012_7/test/good/012_7_2.png
+012_7/test/good/012_7_3.png
+012_7/test/good/012_7_4.png
+012_7/test/forge/012_7_0_Ecoflex 00-50.png
+012_7/test/forge/012_7_0_Gelatine.png
+012_7/test/forge/012_7_0_Latex.png
+012_7/test/forge/012_7_0_WoodGlue.png
+012_7/test/forge/012_7_4_Ecoflex 00-50.png
+012_7/test/forge/012_7_4_Gelatine.png
+012_8/train/good/012_8_5.png
+012_8/train/good/012_8_6.png
+012_8/train/good/012_8_7.png
+012_8/train/good/012_8_8.png
+012_8/train/good/012_8_9.png
+012_8/train/forge/012_8_4_Latex.png
+012_8/train/forge/012_8_4_WoodGlue.png
+012_8/train/forge/012_8_9_Ecoflex 00-50.png
+012_8/train/forge/012_8_9_Gelatine.png
+012_8/train/forge/012_8_9_Latex.png
+012_8/train/forge/012_8_9_WoodGlue.png
+012_8/test/good/012_8_0.png
+012_8/test/good/012_8_1.png
+012_8/test/good/012_8_2.png
+012_8/test/good/012_8_3.png
+012_8/test/good/012_8_4.png
+012_8/test/forge/012_8_0_Ecoflex 00-50.png
+012_8/test/forge/012_8_0_Gelatine.png
+012_8/test/forge/012_8_0_Latex.png
+012_8/test/forge/012_8_0_WoodGlue.png
+012_8/test/forge/012_8_4_Ecoflex 00-50.png
+012_8/test/forge/012_8_4_Gelatine.png
+012_9/train/good/012_9_5.png
+012_9/train/good/012_9_6.png
+012_9/train/good/012_9_7.png
+012_9/train/good/012_9_8.png
+012_9/train/good/012_9_9.png
+012_9/train/forge/012_9_4_Latex.png
+012_9/train/forge/012_9_4_WoodGlue.png
+012_9/train/forge/012_9_9_Ecoflex 00-50.png
+012_9/train/forge/012_9_9_Gelatine.png
+012_9/train/forge/012_9_9_Latex.png
+012_9/train/forge/012_9_9_WoodGlue.png
+012_9/test/good/012_9_0.png
+012_9/test/good/012_9_1.png
+012_9/test/good/012_9_2.png
+012_9/test/good/012_9_3.png
+012_9/test/good/012_9_4.png
+012_9/test/forge/012_9_0_Ecoflex 00-50.png
+012_9/test/forge/012_9_0_Gelatine.png
+012_9/test/forge/012_9_0_Latex.png
+012_9/test/forge/012_9_0_WoodGlue.png
+012_9/test/forge/012_9_4_Ecoflex 00-50.png
+012_9/test/forge/012_9_4_Gelatine.png
+013_0/train/good/013_0_5.png
+013_0/train/good/013_0_6.png
+013_0/train/good/013_0_7.png
+013_0/train/good/013_0_8.png
+013_0/train/good/013_0_9.png
+013_0/train/forge/013_0_4_Liquid Ecoflex.png
+013_0/train/forge/013_0_4_RTV.png
+013_0/train/forge/013_0_4_WoodGlue.png
+013_0/train/forge/013_0_9_Ecoflex 00-50.png
+013_0/train/forge/013_0_9_Gelatine.png
+013_0/train/forge/013_0_9_Latex.png
+013_0/train/forge/013_0_9_Liquid Ecoflex.png
+013_0/train/forge/013_0_9_RTV.png
+013_0/train/forge/013_0_9_WoodGlue.png
+013_0/test/good/013_0_0.png
+013_0/test/good/013_0_1.png
+013_0/test/good/013_0_2.png
+013_0/test/good/013_0_3.png
+013_0/test/good/013_0_4.png
+013_0/test/forge/013_0_0_Ecoflex 00-50.png
+013_0/test/forge/013_0_0_Gelatine.png
+013_0/test/forge/013_0_0_Latex.png
+013_0/test/forge/013_0_0_Liquid Ecoflex.png
+013_0/test/forge/013_0_0_RTV.png
+013_0/test/forge/013_0_0_WoodGlue.png
+013_0/test/forge/013_0_4_Ecoflex 00-50.png
+013_0/test/forge/013_0_4_Gelatine.png
+013_0/test/forge/013_0_4_Latex.png
+013_1/train/good/013_1_5.png
+013_1/train/good/013_1_6.png
+013_1/train/good/013_1_7.png
+013_1/train/good/013_1_8.png
+013_1/train/good/013_1_9.png
+013_1/train/forge/013_1_4_Liquid Ecoflex.png
+013_1/train/forge/013_1_4_RTV.png
+013_1/train/forge/013_1_4_WoodGlue.png
+013_1/train/forge/013_1_9_Ecoflex 00-50.png
+013_1/train/forge/013_1_9_Gelatine.png
+013_1/train/forge/013_1_9_Latex.png
+013_1/train/forge/013_1_9_Liquid Ecoflex.png
+013_1/train/forge/013_1_9_RTV.png
+013_1/train/forge/013_1_9_WoodGlue.png
+013_1/test/good/013_1_0.png
+013_1/test/good/013_1_1.png
+013_1/test/good/013_1_2.png
+013_1/test/good/013_1_3.png
+013_1/test/good/013_1_4.png
+013_1/test/forge/013_1_0_Ecoflex 00-50.png
+013_1/test/forge/013_1_0_Gelatine.png
+013_1/test/forge/013_1_0_Latex.png
+013_1/test/forge/013_1_0_Liquid Ecoflex.png
+013_1/test/forge/013_1_0_RTV.png
+013_1/test/forge/013_1_0_WoodGlue.png
+013_1/test/forge/013_1_4_Ecoflex 00-50.png
+013_1/test/forge/013_1_4_Gelatine.png
+013_1/test/forge/013_1_4_Latex.png
+013_2/train/good/013_2_5.png
+013_2/train/good/013_2_6.png
+013_2/train/good/013_2_7.png
+013_2/train/good/013_2_8.png
+013_2/train/good/013_2_9.png
+013_2/train/forge/013_2_4_Liquid Ecoflex.png
+013_2/train/forge/013_2_4_RTV.png
+013_2/train/forge/013_2_4_WoodGlue.png
+013_2/train/forge/013_2_9_Ecoflex 00-50.png
+013_2/train/forge/013_2_9_Gelatine.png
+013_2/train/forge/013_2_9_Latex.png
+013_2/train/forge/013_2_9_Liquid Ecoflex.png
+013_2/train/forge/013_2_9_RTV.png
+013_2/train/forge/013_2_9_WoodGlue.png
+013_2/test/good/013_2_0.png
+013_2/test/good/013_2_1.png
+013_2/test/good/013_2_2.png
+013_2/test/good/013_2_3.png
+013_2/test/good/013_2_4.png
+013_2/test/forge/013_2_0_Ecoflex 00-50.png
+013_2/test/forge/013_2_0_Gelatine.png
+013_2/test/forge/013_2_0_Latex.png
+013_2/test/forge/013_2_0_Liquid Ecoflex.png
+013_2/test/forge/013_2_0_RTV.png
+013_2/test/forge/013_2_0_WoodGlue.png
+013_2/test/forge/013_2_4_Ecoflex 00-50.png
+013_2/test/forge/013_2_4_Gelatine.png
+013_2/test/forge/013_2_4_Latex.png
+013_3/train/good/013_3_5.png
+013_3/train/good/013_3_6.png
+013_3/train/good/013_3_7.png
+013_3/train/good/013_3_8.png
+013_3/train/good/013_3_9.png
+013_3/train/forge/013_3_4_Liquid Ecoflex.png
+013_3/train/forge/013_3_4_RTV.png
+013_3/train/forge/013_3_4_WoodGlue.png
+013_3/train/forge/013_3_9_Ecoflex 00-50.png
+013_3/train/forge/013_3_9_Gelatine.png
+013_3/train/forge/013_3_9_Latex.png
+013_3/train/forge/013_3_9_Liquid Ecoflex.png
+013_3/train/forge/013_3_9_RTV.png
+013_3/train/forge/013_3_9_WoodGlue.png
+013_3/test/good/013_3_0.png
+013_3/test/good/013_3_1.png
+013_3/test/good/013_3_2.png
+013_3/test/good/013_3_3.png
+013_3/test/good/013_3_4.png
+013_3/test/forge/013_3_0_Ecoflex 00-50.png
+013_3/test/forge/013_3_0_Gelatine.png
+013_3/test/forge/013_3_0_Latex.png
+013_3/test/forge/013_3_0_Liquid Ecoflex.png
+013_3/test/forge/013_3_0_RTV.png
+013_3/test/forge/013_3_0_WoodGlue.png
+013_3/test/forge/013_3_4_Ecoflex 00-50.png
+013_3/test/forge/013_3_4_Gelatine.png
+013_3/test/forge/013_3_4_Latex.png
+013_4/train/good/013_4_5.png
+013_4/train/good/013_4_6.png
+013_4/train/good/013_4_7.png
+013_4/train/good/013_4_8.png
+013_4/train/good/013_4_9.png
+013_4/train/forge/013_4_4_Liquid Ecoflex.png
+013_4/train/forge/013_4_4_RTV.png
+013_4/train/forge/013_4_4_WoodGlue.png
+013_4/train/forge/013_4_9_Ecoflex 00-50.png
+013_4/train/forge/013_4_9_Gelatine.png
+013_4/train/forge/013_4_9_Latex.png
+013_4/train/forge/013_4_9_Liquid Ecoflex.png
+013_4/train/forge/013_4_9_RTV.png
+013_4/train/forge/013_4_9_WoodGlue.png
+013_4/test/good/013_4_0.png
+013_4/test/good/013_4_1.png
+013_4/test/good/013_4_2.png
+013_4/test/good/013_4_3.png
+013_4/test/good/013_4_4.png
+013_4/test/forge/013_4_0_Ecoflex 00-50.png
+013_4/test/forge/013_4_0_Gelatine.png
+013_4/test/forge/013_4_0_Latex.png
+013_4/test/forge/013_4_0_Liquid Ecoflex.png
+013_4/test/forge/013_4_0_RTV.png
+013_4/test/forge/013_4_0_WoodGlue.png
+013_4/test/forge/013_4_4_Ecoflex 00-50.png
+013_4/test/forge/013_4_4_Gelatine.png
+013_4/test/forge/013_4_4_Latex.png
+013_5/train/good/013_5_5.png
+013_5/train/good/013_5_6.png
+013_5/train/good/013_5_7.png
+013_5/train/good/013_5_8.png
+013_5/train/good/013_5_9.png
+013_5/train/forge/013_5_4_Liquid Ecoflex.png
+013_5/train/forge/013_5_4_RTV.png
+013_5/train/forge/013_5_4_WoodGlue.png
+013_5/train/forge/013_5_9_Ecoflex 00-50.png
+013_5/train/forge/013_5_9_Gelatine.png
+013_5/train/forge/013_5_9_Latex.png
+013_5/train/forge/013_5_9_Liquid Ecoflex.png
+013_5/train/forge/013_5_9_RTV.png
+013_5/train/forge/013_5_9_WoodGlue.png
+013_5/test/good/013_5_0.png
+013_5/test/good/013_5_1.png
+013_5/test/good/013_5_2.png
+013_5/test/good/013_5_3.png
+013_5/test/good/013_5_4.png
+013_5/test/forge/013_5_0_Ecoflex 00-50.png
+013_5/test/forge/013_5_0_Gelatine.png
+013_5/test/forge/013_5_0_Latex.png
+013_5/test/forge/013_5_0_Liquid Ecoflex.png
+013_5/test/forge/013_5_0_RTV.png
+013_5/test/forge/013_5_0_WoodGlue.png
+013_5/test/forge/013_5_4_Ecoflex 00-50.png
+013_5/test/forge/013_5_4_Gelatine.png
+013_5/test/forge/013_5_4_Latex.png
+013_6/train/good/013_6_5.png
+013_6/train/good/013_6_6.png
+013_6/train/good/013_6_7.png
+013_6/train/good/013_6_8.png
+013_6/train/good/013_6_9.png
+013_6/train/forge/013_6_4_Liquid Ecoflex.png
+013_6/train/forge/013_6_4_RTV.png
+013_6/train/forge/013_6_4_WoodGlue.png
+013_6/train/forge/013_6_9_Ecoflex 00-50.png
+013_6/train/forge/013_6_9_Gelatine.png
+013_6/train/forge/013_6_9_Latex.png
+013_6/train/forge/013_6_9_Liquid Ecoflex.png
+013_6/train/forge/013_6_9_RTV.png
+013_6/train/forge/013_6_9_WoodGlue.png
+013_6/test/good/013_6_0.png
+013_6/test/good/013_6_1.png
+013_6/test/good/013_6_2.png
+013_6/test/good/013_6_3.png
+013_6/test/good/013_6_4.png
+013_6/test/forge/013_6_0_Ecoflex 00-50.png
+013_6/test/forge/013_6_0_Gelatine.png
+013_6/test/forge/013_6_0_Latex.png
+013_6/test/forge/013_6_0_Liquid Ecoflex.png
+013_6/test/forge/013_6_0_RTV.png
+013_6/test/forge/013_6_0_WoodGlue.png
+013_6/test/forge/013_6_4_Ecoflex 00-50.png
+013_6/test/forge/013_6_4_Gelatine.png
+013_6/test/forge/013_6_4_Latex.png
+013_7/train/good/013_7_5.png
+013_7/train/good/013_7_6.png
+013_7/train/good/013_7_7.png
+013_7/train/good/013_7_8.png
+013_7/train/good/013_7_9.png
+013_7/train/forge/013_7_4_Liquid Ecoflex.png
+013_7/train/forge/013_7_4_RTV.png
+013_7/train/forge/013_7_4_WoodGlue.png
+013_7/train/forge/013_7_9_Ecoflex 00-50.png
+013_7/train/forge/013_7_9_Gelatine.png
+013_7/train/forge/013_7_9_Latex.png
+013_7/train/forge/013_7_9_Liquid Ecoflex.png
+013_7/train/forge/013_7_9_RTV.png
+013_7/train/forge/013_7_9_WoodGlue.png
+013_7/test/good/013_7_0.png
+013_7/test/good/013_7_1.png
+013_7/test/good/013_7_2.png
+013_7/test/good/013_7_3.png
+013_7/test/good/013_7_4.png
+013_7/test/forge/013_7_0_Ecoflex 00-50.png
+013_7/test/forge/013_7_0_Gelatine.png
+013_7/test/forge/013_7_0_Latex.png
+013_7/test/forge/013_7_0_Liquid Ecoflex.png
+013_7/test/forge/013_7_0_RTV.png
+013_7/test/forge/013_7_0_WoodGlue.png
+013_7/test/forge/013_7_4_Ecoflex 00-50.png
+013_7/test/forge/013_7_4_Gelatine.png
+013_7/test/forge/013_7_4_Latex.png
+013_8/train/good/013_8_5.png
+013_8/train/good/013_8_6.png
+013_8/train/good/013_8_7.png
+013_8/train/good/013_8_8.png
+013_8/train/good/013_8_9.png
+013_8/train/forge/013_8_4_Liquid Ecoflex.png
+013_8/train/forge/013_8_4_RTV.png
+013_8/train/forge/013_8_4_WoodGlue.png
+013_8/train/forge/013_8_9_Ecoflex 00-50.png
+013_8/train/forge/013_8_9_Gelatine.png
+013_8/train/forge/013_8_9_Latex.png
+013_8/train/forge/013_8_9_Liquid Ecoflex.png
+013_8/train/forge/013_8_9_RTV.png
+013_8/train/forge/013_8_9_WoodGlue.png
+013_8/test/good/013_8_0.png
+013_8/test/good/013_8_1.png
+013_8/test/good/013_8_2.png
+013_8/test/good/013_8_3.png
+013_8/test/good/013_8_4.png
+013_8/test/forge/013_8_0_Ecoflex 00-50.png
+013_8/test/forge/013_8_0_Gelatine.png
+013_8/test/forge/013_8_0_Latex.png
+013_8/test/forge/013_8_0_Liquid Ecoflex.png
+013_8/test/forge/013_8_0_RTV.png
+013_8/test/forge/013_8_0_WoodGlue.png
+013_8/test/forge/013_8_4_Ecoflex 00-50.png
+013_8/test/forge/013_8_4_Gelatine.png
+013_8/test/forge/013_8_4_Latex.png
+013_9/train/good/013_9_5.png
+013_9/train/good/013_9_6.png
+013_9/train/good/013_9_7.png
+013_9/train/good/013_9_8.png
+013_9/train/good/013_9_9.png
+013_9/train/forge/013_9_4_Liquid Ecoflex.png
+013_9/train/forge/013_9_4_RTV.png
+013_9/train/forge/013_9_4_WoodGlue.png
+013_9/train/forge/013_9_9_Ecoflex 00-50.png
+013_9/train/forge/013_9_9_Gelatine.png
+013_9/train/forge/013_9_9_Latex.png
+013_9/train/forge/013_9_9_Liquid Ecoflex.png
+013_9/train/forge/013_9_9_RTV.png
+013_9/train/forge/013_9_9_WoodGlue.png
+013_9/test/good/013_9_0.png
+013_9/test/good/013_9_1.png
+013_9/test/good/013_9_2.png
+013_9/test/good/013_9_3.png
+013_9/test/good/013_9_4.png
+013_9/test/forge/013_9_0_Ecoflex 00-50.png
+013_9/test/forge/013_9_0_Gelatine.png
+013_9/test/forge/013_9_0_Latex.png
+013_9/test/forge/013_9_0_Liquid Ecoflex.png
+013_9/test/forge/013_9_0_RTV.png
+013_9/test/forge/013_9_0_WoodGlue.png
+013_9/test/forge/013_9_4_Ecoflex 00-50.png
+013_9/test/forge/013_9_4_Gelatine.png
+013_9/test/forge/013_9_4_Latex.png
+014_0/train/good/014_0_5.png
+014_0/train/good/014_0_6.png
+014_0/train/good/014_0_7.png
+014_0/train/good/014_0_8.png
+014_0/train/good/014_0_9.png
+014_0/train/forge/014_0_4_Latex.png
+014_0/train/forge/014_0_4_WoodGlue.png
+014_0/train/forge/014_0_9_Ecoflex 00-50.png
+014_0/train/forge/014_0_9_Gelatine.png
+014_0/train/forge/014_0_9_Latex.png
+014_0/train/forge/014_0_9_WoodGlue.png
+014_0/test/good/014_0_0.png
+014_0/test/good/014_0_1.png
+014_0/test/good/014_0_2.png
+014_0/test/good/014_0_3.png
+014_0/test/good/014_0_4.png
+014_0/test/forge/014_0_0_Ecoflex 00-50.png
+014_0/test/forge/014_0_0_Gelatine.png
+014_0/test/forge/014_0_0_Latex.png
+014_0/test/forge/014_0_0_WoodGlue.png
+014_0/test/forge/014_0_4_Ecoflex 00-50.png
+014_0/test/forge/014_0_4_Gelatine.png
+014_1/train/good/014_1_5.png
+014_1/train/good/014_1_6.png
+014_1/train/good/014_1_7.png
+014_1/train/good/014_1_8.png
+014_1/train/good/014_1_9.png
+014_1/train/forge/014_1_4_Latex.png
+014_1/train/forge/014_1_4_WoodGlue.png
+014_1/train/forge/014_1_9_Ecoflex 00-50.png
+014_1/train/forge/014_1_9_Gelatine.png
+014_1/train/forge/014_1_9_Latex.png
+014_1/train/forge/014_1_9_WoodGlue.png
+014_1/test/good/014_1_0.png
+014_1/test/good/014_1_1.png
+014_1/test/good/014_1_2.png
+014_1/test/good/014_1_3.png
+014_1/test/good/014_1_4.png
+014_1/test/forge/014_1_0_Ecoflex 00-50.png
+014_1/test/forge/014_1_0_Gelatine.png
+014_1/test/forge/014_1_0_Latex.png
+014_1/test/forge/014_1_0_WoodGlue.png
+014_1/test/forge/014_1_4_Ecoflex 00-50.png
+014_1/test/forge/014_1_4_Gelatine.png
+014_2/train/good/014_2_5.png
+014_2/train/good/014_2_6.png
+014_2/train/good/014_2_7.png
+014_2/train/good/014_2_8.png
+014_2/train/good/014_2_9.png
+014_2/train/forge/014_2_4_Latex.png
+014_2/train/forge/014_2_4_WoodGlue.png
+014_2/train/forge/014_2_9_Ecoflex 00-50.png
+014_2/train/forge/014_2_9_Gelatine.png
+014_2/train/forge/014_2_9_Latex.png
+014_2/train/forge/014_2_9_WoodGlue.png
+014_2/test/good/014_2_0.png
+014_2/test/good/014_2_1.png
+014_2/test/good/014_2_2.png
+014_2/test/good/014_2_3.png
+014_2/test/good/014_2_4.png
+014_2/test/forge/014_2_0_Ecoflex 00-50.png
+014_2/test/forge/014_2_0_Gelatine.png
+014_2/test/forge/014_2_0_Latex.png
+014_2/test/forge/014_2_0_WoodGlue.png
+014_2/test/forge/014_2_4_Ecoflex 00-50.png
+014_2/test/forge/014_2_4_Gelatine.png
+014_3/train/good/014_3_5.png
+014_3/train/good/014_3_6.png
+014_3/train/good/014_3_7.png
+014_3/train/good/014_3_8.png
+014_3/train/good/014_3_9.png
+014_3/train/forge/014_3_4_Latex.png
+014_3/train/forge/014_3_4_WoodGlue.png
+014_3/train/forge/014_3_9_Ecoflex 00-50.png
+014_3/train/forge/014_3_9_Gelatine.png
+014_3/train/forge/014_3_9_Latex.png
+014_3/train/forge/014_3_9_WoodGlue.png
+014_3/test/good/014_3_0.png
+014_3/test/good/014_3_1.png
+014_3/test/good/014_3_2.png
+014_3/test/good/014_3_3.png
+014_3/test/good/014_3_4.png
+014_3/test/forge/014_3_0_Ecoflex 00-50.png
+014_3/test/forge/014_3_0_Gelatine.png
+014_3/test/forge/014_3_0_Latex.png
+014_3/test/forge/014_3_0_WoodGlue.png
+014_3/test/forge/014_3_4_Ecoflex 00-50.png
+014_3/test/forge/014_3_4_Gelatine.png
+014_4/train/good/014_4_5.png
+014_4/train/good/014_4_6.png
+014_4/train/good/014_4_7.png
+014_4/train/good/014_4_8.png
+014_4/train/good/014_4_9.png
+014_4/train/forge/014_4_4_Latex.png
+014_4/train/forge/014_4_4_WoodGlue.png
+014_4/train/forge/014_4_9_Ecoflex 00-50.png
+014_4/train/forge/014_4_9_Gelatine.png
+014_4/train/forge/014_4_9_Latex.png
+014_4/train/forge/014_4_9_WoodGlue.png
+014_4/test/good/014_4_0.png
+014_4/test/good/014_4_1.png
+014_4/test/good/014_4_2.png
+014_4/test/good/014_4_3.png
+014_4/test/good/014_4_4.png
+014_4/test/forge/014_4_0_Ecoflex 00-50.png
+014_4/test/forge/014_4_0_Gelatine.png
+014_4/test/forge/014_4_0_Latex.png
+014_4/test/forge/014_4_0_WoodGlue.png
+014_4/test/forge/014_4_4_Ecoflex 00-50.png
+014_4/test/forge/014_4_4_Gelatine.png
+014_5/train/good/014_5_5.png
+014_5/train/good/014_5_6.png
+014_5/train/good/014_5_7.png
+014_5/train/good/014_5_8.png
+014_5/train/good/014_5_9.png
+014_5/train/forge/014_5_4_Latex.png
+014_5/train/forge/014_5_4_WoodGlue.png
+014_5/train/forge/014_5_9_Ecoflex 00-50.png
+014_5/train/forge/014_5_9_Gelatine.png
+014_5/train/forge/014_5_9_Latex.png
+014_5/train/forge/014_5_9_WoodGlue.png
+014_5/test/good/014_5_0.png
+014_5/test/good/014_5_1.png
+014_5/test/good/014_5_2.png
+014_5/test/good/014_5_3.png
+014_5/test/good/014_5_4.png
+014_5/test/forge/014_5_0_Ecoflex 00-50.png
+014_5/test/forge/014_5_0_Gelatine.png
+014_5/test/forge/014_5_0_Latex.png
+014_5/test/forge/014_5_0_WoodGlue.png
+014_5/test/forge/014_5_4_Ecoflex 00-50.png
+014_5/test/forge/014_5_4_Gelatine.png
+014_6/train/good/014_6_5.png
+014_6/train/good/014_6_6.png
+014_6/train/good/014_6_7.png
+014_6/train/good/014_6_8.png
+014_6/train/good/014_6_9.png
+014_6/train/forge/014_6_4_Latex.png
+014_6/train/forge/014_6_4_WoodGlue.png
+014_6/train/forge/014_6_9_Ecoflex 00-50.png
+014_6/train/forge/014_6_9_Gelatine.png
+014_6/train/forge/014_6_9_Latex.png
+014_6/train/forge/014_6_9_WoodGlue.png
+014_6/test/good/014_6_0.png
+014_6/test/good/014_6_1.png
+014_6/test/good/014_6_2.png
+014_6/test/good/014_6_3.png
+014_6/test/good/014_6_4.png
+014_6/test/forge/014_6_0_Ecoflex 00-50.png
+014_6/test/forge/014_6_0_Gelatine.png
+014_6/test/forge/014_6_0_Latex.png
+014_6/test/forge/014_6_0_WoodGlue.png
+014_6/test/forge/014_6_4_Ecoflex 00-50.png
+014_6/test/forge/014_6_4_Gelatine.png
+014_7/train/good/014_7_5.png
+014_7/train/good/014_7_6.png
+014_7/train/good/014_7_7.png
+014_7/train/good/014_7_8.png
+014_7/train/good/014_7_9.png
+014_7/train/forge/014_7_4_Latex.png
+014_7/train/forge/014_7_4_WoodGlue.png
+014_7/train/forge/014_7_9_Ecoflex 00-50.png
+014_7/train/forge/014_7_9_Gelatine.png
+014_7/train/forge/014_7_9_Latex.png
+014_7/train/forge/014_7_9_WoodGlue.png
+014_7/test/good/014_7_0.png
+014_7/test/good/014_7_1.png
+014_7/test/good/014_7_2.png
+014_7/test/good/014_7_3.png
+014_7/test/good/014_7_4.png
+014_7/test/forge/014_7_0_Ecoflex 00-50.png
+014_7/test/forge/014_7_0_Gelatine.png
+014_7/test/forge/014_7_0_Latex.png
+014_7/test/forge/014_7_0_WoodGlue.png
+014_7/test/forge/014_7_4_Ecoflex 00-50.png
+014_7/test/forge/014_7_4_Gelatine.png
+014_8/train/good/014_8_5.png
+014_8/train/good/014_8_6.png
+014_8/train/good/014_8_7.png
+014_8/train/good/014_8_8.png
+014_8/train/good/014_8_9.png
+014_8/train/forge/014_8_4_Latex.png
+014_8/train/forge/014_8_4_WoodGlue.png
+014_8/train/forge/014_8_9_Ecoflex 00-50.png
+014_8/train/forge/014_8_9_Gelatine.png
+014_8/train/forge/014_8_9_Latex.png
+014_8/train/forge/014_8_9_WoodGlue.png
+014_8/test/good/014_8_0.png
+014_8/test/good/014_8_1.png
+014_8/test/good/014_8_2.png
+014_8/test/good/014_8_3.png
+014_8/test/good/014_8_4.png
+014_8/test/forge/014_8_0_Ecoflex 00-50.png
+014_8/test/forge/014_8_0_Gelatine.png
+014_8/test/forge/014_8_0_Latex.png
+014_8/test/forge/014_8_0_WoodGlue.png
+014_8/test/forge/014_8_4_Ecoflex 00-50.png
+014_8/test/forge/014_8_4_Gelatine.png
+014_9/train/good/014_9_5.png
+014_9/train/good/014_9_6.png
+014_9/train/good/014_9_7.png
+014_9/train/good/014_9_8.png
+014_9/train/good/014_9_9.png
+014_9/train/forge/014_9_4_Latex.png
+014_9/train/forge/014_9_4_WoodGlue.png
+014_9/train/forge/014_9_9_Ecoflex 00-50.png
+014_9/train/forge/014_9_9_Gelatine.png
+014_9/train/forge/014_9_9_Latex.png
+014_9/train/forge/014_9_9_WoodGlue.png
+014_9/test/good/014_9_0.png
+014_9/test/good/014_9_1.png
+014_9/test/good/014_9_2.png
+014_9/test/good/014_9_3.png
+014_9/test/good/014_9_4.png
+014_9/test/forge/014_9_0_Ecoflex 00-50.png
+014_9/test/forge/014_9_0_Gelatine.png
+014_9/test/forge/014_9_0_Latex.png
+014_9/test/forge/014_9_0_WoodGlue.png
+014_9/test/forge/014_9_4_Ecoflex 00-50.png
+014_9/test/forge/014_9_4_Gelatine.png
+015_0/train/good/015_0_5.png
+015_0/train/good/015_0_6.png
+015_0/train/good/015_0_7.png
+015_0/train/good/015_0_8.png
+015_0/train/good/015_0_9.png
+015_0/train/forge/015_0_4_Liquid Ecoflex.png
+015_0/train/forge/015_0_4_RTV.png
+015_0/train/forge/015_0_4_WoodGlue.png
+015_0/train/forge/015_0_9_Ecoflex 00-50.png
+015_0/train/forge/015_0_9_Gelatine.png
+015_0/train/forge/015_0_9_Latex.png
+015_0/train/forge/015_0_9_Liquid Ecoflex.png
+015_0/train/forge/015_0_9_RTV.png
+015_0/train/forge/015_0_9_WoodGlue.png
+015_0/test/good/015_0_0.png
+015_0/test/good/015_0_1.png
+015_0/test/good/015_0_2.png
+015_0/test/good/015_0_3.png
+015_0/test/good/015_0_4.png
+015_0/test/forge/015_0_0_Ecoflex 00-50.png
+015_0/test/forge/015_0_0_Gelatine.png
+015_0/test/forge/015_0_0_Latex.png
+015_0/test/forge/015_0_0_Liquid Ecoflex.png
+015_0/test/forge/015_0_0_RTV.png
+015_0/test/forge/015_0_0_WoodGlue.png
+015_0/test/forge/015_0_4_Ecoflex 00-50.png
+015_0/test/forge/015_0_4_Gelatine.png
+015_0/test/forge/015_0_4_Latex.png
+015_1/train/good/015_1_5.png
+015_1/train/good/015_1_6.png
+015_1/train/good/015_1_7.png
+015_1/train/good/015_1_8.png
+015_1/train/good/015_1_9.png
+015_1/train/forge/015_1_4_Liquid Ecoflex.png
+015_1/train/forge/015_1_4_RTV.png
+015_1/train/forge/015_1_4_WoodGlue.png
+015_1/train/forge/015_1_9_Ecoflex 00-50.png
+015_1/train/forge/015_1_9_Gelatine.png
+015_1/train/forge/015_1_9_Latex.png
+015_1/train/forge/015_1_9_Liquid Ecoflex.png
+015_1/train/forge/015_1_9_RTV.png
+015_1/train/forge/015_1_9_WoodGlue.png
+015_1/test/good/015_1_0.png
+015_1/test/good/015_1_1.png
+015_1/test/good/015_1_2.png
+015_1/test/good/015_1_3.png
+015_1/test/good/015_1_4.png
+015_1/test/forge/015_1_0_Ecoflex 00-50.png
+015_1/test/forge/015_1_0_Gelatine.png
+015_1/test/forge/015_1_0_Latex.png
+015_1/test/forge/015_1_0_Liquid Ecoflex.png
+015_1/test/forge/015_1_0_RTV.png
+015_1/test/forge/015_1_0_WoodGlue.png
+015_1/test/forge/015_1_4_Ecoflex 00-50.png
+015_1/test/forge/015_1_4_Gelatine.png
+015_1/test/forge/015_1_4_Latex.png
+015_2/train/good/015_2_5.png
+015_2/train/good/015_2_6.png
+015_2/train/good/015_2_7.png
+015_2/train/good/015_2_8.png
+015_2/train/good/015_2_9.png
+015_2/train/forge/015_2_4_Liquid Ecoflex.png
+015_2/train/forge/015_2_4_RTV.png
+015_2/train/forge/015_2_4_WoodGlue.png
+015_2/train/forge/015_2_9_Ecoflex 00-50.png
+015_2/train/forge/015_2_9_Gelatine.png
+015_2/train/forge/015_2_9_Latex.png
+015_2/train/forge/015_2_9_Liquid Ecoflex.png
+015_2/train/forge/015_2_9_RTV.png
+015_2/train/forge/015_2_9_WoodGlue.png
+015_2/test/good/015_2_0.png
+015_2/test/good/015_2_1.png
+015_2/test/good/015_2_2.png
+015_2/test/good/015_2_3.png
+015_2/test/good/015_2_4.png
+015_2/test/forge/015_2_0_Ecoflex 00-50.png
+015_2/test/forge/015_2_0_Gelatine.png
+015_2/test/forge/015_2_0_Latex.png
+015_2/test/forge/015_2_0_Liquid Ecoflex.png
+015_2/test/forge/015_2_0_RTV.png
+015_2/test/forge/015_2_0_WoodGlue.png
+015_2/test/forge/015_2_4_Ecoflex 00-50.png
+015_2/test/forge/015_2_4_Gelatine.png
+015_2/test/forge/015_2_4_Latex.png
+015_3/train/good/015_3_5.png
+015_3/train/good/015_3_6.png
+015_3/train/good/015_3_7.png
+015_3/train/good/015_3_8.png
+015_3/train/good/015_3_9.png
+015_3/train/forge/015_3_4_Liquid Ecoflex.png
+015_3/train/forge/015_3_4_RTV.png
+015_3/train/forge/015_3_4_WoodGlue.png
+015_3/train/forge/015_3_9_Ecoflex 00-50.png
+015_3/train/forge/015_3_9_Gelatine.png
+015_3/train/forge/015_3_9_Latex.png
+015_3/train/forge/015_3_9_Liquid Ecoflex.png
+015_3/train/forge/015_3_9_RTV.png
+015_3/train/forge/015_3_9_WoodGlue.png
+015_3/test/good/015_3_0.png
+015_3/test/good/015_3_1.png
+015_3/test/good/015_3_2.png
+015_3/test/good/015_3_3.png
+015_3/test/good/015_3_4.png
+015_3/test/forge/015_3_0_Ecoflex 00-50.png
+015_3/test/forge/015_3_0_Gelatine.png
+015_3/test/forge/015_3_0_Latex.png
+015_3/test/forge/015_3_0_Liquid Ecoflex.png
+015_3/test/forge/015_3_0_RTV.png
+015_3/test/forge/015_3_0_WoodGlue.png
+015_3/test/forge/015_3_4_Ecoflex 00-50.png
+015_3/test/forge/015_3_4_Gelatine.png
+015_3/test/forge/015_3_4_Latex.png
+015_4/train/good/015_4_5.png
+015_4/train/good/015_4_6.png
+015_4/train/good/015_4_7.png
+015_4/train/good/015_4_8.png
+015_4/train/good/015_4_9.png
+015_4/train/forge/015_4_4_Liquid Ecoflex.png
+015_4/train/forge/015_4_4_RTV.png
+015_4/train/forge/015_4_4_WoodGlue.png
+015_4/train/forge/015_4_9_Ecoflex 00-50.png
+015_4/train/forge/015_4_9_Gelatine.png
+015_4/train/forge/015_4_9_Latex.png
+015_4/train/forge/015_4_9_Liquid Ecoflex.png
+015_4/train/forge/015_4_9_RTV.png
+015_4/train/forge/015_4_9_WoodGlue.png
+015_4/test/good/015_4_0.png
+015_4/test/good/015_4_1.png
+015_4/test/good/015_4_2.png
+015_4/test/good/015_4_3.png
+015_4/test/good/015_4_4.png
+015_4/test/forge/015_4_0_Ecoflex 00-50.png
+015_4/test/forge/015_4_0_Gelatine.png
+015_4/test/forge/015_4_0_Latex.png
+015_4/test/forge/015_4_0_Liquid Ecoflex.png
+015_4/test/forge/015_4_0_RTV.png
+015_4/test/forge/015_4_0_WoodGlue.png
+015_4/test/forge/015_4_4_Ecoflex 00-50.png
+015_4/test/forge/015_4_4_Gelatine.png
+015_4/test/forge/015_4_4_Latex.png
+015_5/train/good/015_5_5.png
+015_5/train/good/015_5_6.png
+015_5/train/good/015_5_7.png
+015_5/train/good/015_5_8.png
+015_5/train/good/015_5_9.png
+015_5/train/forge/015_5_4_Liquid Ecoflex.png
+015_5/train/forge/015_5_4_RTV.png
+015_5/train/forge/015_5_4_WoodGlue.png
+015_5/train/forge/015_5_9_Ecoflex 00-50.png
+015_5/train/forge/015_5_9_Gelatine.png
+015_5/train/forge/015_5_9_Latex.png
+015_5/train/forge/015_5_9_Liquid Ecoflex.png
+015_5/train/forge/015_5_9_RTV.png
+015_5/train/forge/015_5_9_WoodGlue.png
+015_5/test/good/015_5_0.png
+015_5/test/good/015_5_1.png
+015_5/test/good/015_5_2.png
+015_5/test/good/015_5_3.png
+015_5/test/good/015_5_4.png
+015_5/test/forge/015_5_0_Ecoflex 00-50.png
+015_5/test/forge/015_5_0_Gelatine.png
+015_5/test/forge/015_5_0_Latex.png
+015_5/test/forge/015_5_0_Liquid Ecoflex.png
+015_5/test/forge/015_5_0_RTV.png
+015_5/test/forge/015_5_0_WoodGlue.png
+015_5/test/forge/015_5_4_Ecoflex 00-50.png
+015_5/test/forge/015_5_4_Gelatine.png
+015_5/test/forge/015_5_4_Latex.png
+015_6/train/good/015_6_5.png
+015_6/train/good/015_6_6.png
+015_6/train/good/015_6_7.png
+015_6/train/good/015_6_8.png
+015_6/train/good/015_6_9.png
+015_6/train/forge/015_6_4_Liquid Ecoflex.png
+015_6/train/forge/015_6_4_RTV.png
+015_6/train/forge/015_6_4_WoodGlue.png
+015_6/train/forge/015_6_9_Ecoflex 00-50.png
+015_6/train/forge/015_6_9_Gelatine.png
+015_6/train/forge/015_6_9_Latex.png
+015_6/train/forge/015_6_9_Liquid Ecoflex.png
+015_6/train/forge/015_6_9_RTV.png
+015_6/train/forge/015_6_9_WoodGlue.png
+015_6/test/good/015_6_0.png
+015_6/test/good/015_6_1.png
+015_6/test/good/015_6_2.png
+015_6/test/good/015_6_3.png
+015_6/test/good/015_6_4.png
+015_6/test/forge/015_6_0_Ecoflex 00-50.png
+015_6/test/forge/015_6_0_Gelatine.png
+015_6/test/forge/015_6_0_Latex.png
+015_6/test/forge/015_6_0_Liquid Ecoflex.png
+015_6/test/forge/015_6_0_RTV.png
+015_6/test/forge/015_6_0_WoodGlue.png
+015_6/test/forge/015_6_4_Ecoflex 00-50.png
+015_6/test/forge/015_6_4_Gelatine.png
+015_6/test/forge/015_6_4_Latex.png
+015_7/train/good/015_7_5.png
+015_7/train/good/015_7_6.png
+015_7/train/good/015_7_7.png
+015_7/train/good/015_7_8.png
+015_7/train/good/015_7_9.png
+015_7/train/forge/015_7_4_Liquid Ecoflex.png
+015_7/train/forge/015_7_4_RTV.png
+015_7/train/forge/015_7_4_WoodGlue.png
+015_7/train/forge/015_7_9_Ecoflex 00-50.png
+015_7/train/forge/015_7_9_Gelatine.png
+015_7/train/forge/015_7_9_Latex.png
+015_7/train/forge/015_7_9_Liquid Ecoflex.png
+015_7/train/forge/015_7_9_RTV.png
+015_7/train/forge/015_7_9_WoodGlue.png
+015_7/test/good/015_7_0.png
+015_7/test/good/015_7_1.png
+015_7/test/good/015_7_2.png
+015_7/test/good/015_7_3.png
+015_7/test/good/015_7_4.png
+015_7/test/forge/015_7_0_Ecoflex 00-50.png
+015_7/test/forge/015_7_0_Gelatine.png
+015_7/test/forge/015_7_0_Latex.png
+015_7/test/forge/015_7_0_Liquid Ecoflex.png
+015_7/test/forge/015_7_0_RTV.png
+015_7/test/forge/015_7_0_WoodGlue.png
+015_7/test/forge/015_7_4_Ecoflex 00-50.png
+015_7/test/forge/015_7_4_Gelatine.png
+015_7/test/forge/015_7_4_Latex.png
+015_8/train/good/015_8_5.png
+015_8/train/good/015_8_6.png
+015_8/train/good/015_8_7.png
+015_8/train/good/015_8_8.png
+015_8/train/good/015_8_9.png
+015_8/train/forge/015_8_4_Liquid Ecoflex.png
+015_8/train/forge/015_8_4_RTV.png
+015_8/train/forge/015_8_4_WoodGlue.png
+015_8/train/forge/015_8_9_Ecoflex 00-50.png
+015_8/train/forge/015_8_9_Gelatine.png
+015_8/train/forge/015_8_9_Latex.png
+015_8/train/forge/015_8_9_Liquid Ecoflex.png
+015_8/train/forge/015_8_9_RTV.png
+015_8/train/forge/015_8_9_WoodGlue.png
+015_8/test/good/015_8_0.png
+015_8/test/good/015_8_1.png
+015_8/test/good/015_8_2.png
+015_8/test/good/015_8_3.png
+015_8/test/good/015_8_4.png
+015_8/test/forge/015_8_0_Ecoflex 00-50.png
+015_8/test/forge/015_8_0_Gelatine.png
+015_8/test/forge/015_8_0_Latex.png
+015_8/test/forge/015_8_0_Liquid Ecoflex.png
+015_8/test/forge/015_8_0_RTV.png
+015_8/test/forge/015_8_0_WoodGlue.png
+015_8/test/forge/015_8_4_Ecoflex 00-50.png
+015_8/test/forge/015_8_4_Gelatine.png
+015_8/test/forge/015_8_4_Latex.png
+015_9/train/good/015_9_5.png
+015_9/train/good/015_9_6.png
+015_9/train/good/015_9_7.png
+015_9/train/good/015_9_8.png
+015_9/train/good/015_9_9.png
+015_9/train/forge/015_9_4_Liquid Ecoflex.png
+015_9/train/forge/015_9_4_RTV.png
+015_9/train/forge/015_9_4_WoodGlue.png
+015_9/train/forge/015_9_9_Ecoflex 00-50.png
+015_9/train/forge/015_9_9_Gelatine.png
+015_9/train/forge/015_9_9_Latex.png
+015_9/train/forge/015_9_9_Liquid Ecoflex.png
+015_9/train/forge/015_9_9_RTV.png
+015_9/train/forge/015_9_9_WoodGlue.png
+015_9/test/good/015_9_0.png
+015_9/test/good/015_9_1.png
+015_9/test/good/015_9_2.png
+015_9/test/good/015_9_3.png
+015_9/test/good/015_9_4.png
+015_9/test/forge/015_9_0_Ecoflex 00-50.png
+015_9/test/forge/015_9_0_Gelatine.png
+015_9/test/forge/015_9_0_Latex.png
+015_9/test/forge/015_9_0_Liquid Ecoflex.png
+015_9/test/forge/015_9_0_RTV.png
+015_9/test/forge/015_9_0_WoodGlue.png
+015_9/test/forge/015_9_4_Ecoflex 00-50.png
+015_9/test/forge/015_9_4_Gelatine.png
+015_9/test/forge/015_9_4_Latex.png
+019_0/train/good/019_0_5.png
+019_0/train/good/019_0_6.png
+019_0/train/good/019_0_7.png
+019_0/train/good/019_0_8.png
+019_0/train/good/019_0_9.png
+019_0/train/forge/019_0_4_Latex.png
+019_0/train/forge/019_0_4_WoodGlue.png
+019_0/train/forge/019_0_9_Ecoflex 00-50.png
+019_0/train/forge/019_0_9_Gelatine.png
+019_0/train/forge/019_0_9_Latex.png
+019_0/train/forge/019_0_9_WoodGlue.png
+019_0/test/good/019_0_0.png
+019_0/test/good/019_0_1.png
+019_0/test/good/019_0_2.png
+019_0/test/good/019_0_3.png
+019_0/test/good/019_0_4.png
+019_0/test/forge/019_0_0_Ecoflex 00-50.png
+019_0/test/forge/019_0_0_Gelatine.png
+019_0/test/forge/019_0_0_Latex.png
+019_0/test/forge/019_0_0_WoodGlue.png
+019_0/test/forge/019_0_4_Ecoflex 00-50.png
+019_0/test/forge/019_0_4_Gelatine.png
+019_1/train/good/019_1_5.png
+019_1/train/good/019_1_6.png
+019_1/train/good/019_1_7.png
+019_1/train/good/019_1_8.png
+019_1/train/good/019_1_9.png
+019_1/train/forge/019_1_4_Latex.png
+019_1/train/forge/019_1_4_WoodGlue.png
+019_1/train/forge/019_1_9_Ecoflex 00-50.png
+019_1/train/forge/019_1_9_Gelatine.png
+019_1/train/forge/019_1_9_Latex.png
+019_1/train/forge/019_1_9_WoodGlue.png
+019_1/test/good/019_1_0.png
+019_1/test/good/019_1_1.png
+019_1/test/good/019_1_2.png
+019_1/test/good/019_1_3.png
+019_1/test/good/019_1_4.png
+019_1/test/forge/019_1_0_Ecoflex 00-50.png
+019_1/test/forge/019_1_0_Gelatine.png
+019_1/test/forge/019_1_0_Latex.png
+019_1/test/forge/019_1_0_WoodGlue.png
+019_1/test/forge/019_1_4_Ecoflex 00-50.png
+019_1/test/forge/019_1_4_Gelatine.png
+019_2/train/good/019_2_5.png
+019_2/train/good/019_2_6.png
+019_2/train/good/019_2_7.png
+019_2/train/good/019_2_8.png
+019_2/train/good/019_2_9.png
+019_2/train/forge/019_2_4_Latex.png
+019_2/train/forge/019_2_4_WoodGlue.png
+019_2/train/forge/019_2_9_Ecoflex 00-50.png
+019_2/train/forge/019_2_9_Gelatine.png
+019_2/train/forge/019_2_9_Latex.png
+019_2/train/forge/019_2_9_WoodGlue.png
+019_2/test/good/019_2_0.png
+019_2/test/good/019_2_1.png
+019_2/test/good/019_2_2.png
+019_2/test/good/019_2_3.png
+019_2/test/good/019_2_4.png
+019_2/test/forge/019_2_0_Ecoflex 00-50.png
+019_2/test/forge/019_2_0_Gelatine.png
+019_2/test/forge/019_2_0_Latex.png
+019_2/test/forge/019_2_0_WoodGlue.png
+019_2/test/forge/019_2_4_Ecoflex 00-50.png
+019_2/test/forge/019_2_4_Gelatine.png
+019_3/train/good/019_3_5.png
+019_3/train/good/019_3_6.png
+019_3/train/good/019_3_7.png
+019_3/train/good/019_3_8.png
+019_3/train/good/019_3_9.png
+019_3/train/forge/019_3_4_Latex.png
+019_3/train/forge/019_3_4_WoodGlue.png
+019_3/train/forge/019_3_9_Ecoflex 00-50.png
+019_3/train/forge/019_3_9_Gelatine.png
+019_3/train/forge/019_3_9_Latex.png
+019_3/train/forge/019_3_9_WoodGlue.png
+019_3/test/good/019_3_0.png
+019_3/test/good/019_3_1.png
+019_3/test/good/019_3_2.png
+019_3/test/good/019_3_3.png
+019_3/test/good/019_3_4.png
+019_3/test/forge/019_3_0_Ecoflex 00-50.png
+019_3/test/forge/019_3_0_Gelatine.png
+019_3/test/forge/019_3_0_Latex.png
+019_3/test/forge/019_3_0_WoodGlue.png
+019_3/test/forge/019_3_4_Ecoflex 00-50.png
+019_3/test/forge/019_3_4_Gelatine.png
+019_4/train/good/019_4_5.png
+019_4/train/good/019_4_6.png
+019_4/train/good/019_4_7.png
+019_4/train/good/019_4_8.png
+019_4/train/good/019_4_9.png
+019_4/train/forge/019_4_4_Latex.png
+019_4/train/forge/019_4_4_WoodGlue.png
+019_4/train/forge/019_4_9_Ecoflex 00-50.png
+019_4/train/forge/019_4_9_Gelatine.png
+019_4/train/forge/019_4_9_Latex.png
+019_4/train/forge/019_4_9_WoodGlue.png
+019_4/test/good/019_4_0.png
+019_4/test/good/019_4_1.png
+019_4/test/good/019_4_2.png
+019_4/test/good/019_4_3.png
+019_4/test/good/019_4_4.png
+019_4/test/forge/019_4_0_Ecoflex 00-50.png
+019_4/test/forge/019_4_0_Gelatine.png
+019_4/test/forge/019_4_0_Latex.png
+019_4/test/forge/019_4_0_WoodGlue.png
+019_4/test/forge/019_4_4_Ecoflex 00-50.png
+019_4/test/forge/019_4_4_Gelatine.png
+019_5/train/good/019_5_5.png
+019_5/train/good/019_5_6.png
+019_5/train/good/019_5_7.png
+019_5/train/good/019_5_8.png
+019_5/train/good/019_5_9.png
+019_5/train/forge/019_5_4_Latex.png
+019_5/train/forge/019_5_4_WoodGlue.png
+019_5/train/forge/019_5_9_Ecoflex 00-50.png
+019_5/train/forge/019_5_9_Gelatine.png
+019_5/train/forge/019_5_9_Latex.png
+019_5/train/forge/019_5_9_WoodGlue.png
+019_5/test/good/019_5_0.png
+019_5/test/good/019_5_1.png
+019_5/test/good/019_5_2.png
+019_5/test/good/019_5_3.png
+019_5/test/good/019_5_4.png
+019_5/test/forge/019_5_0_Ecoflex 00-50.png
+019_5/test/forge/019_5_0_Gelatine.png
+019_5/test/forge/019_5_0_Latex.png
+019_5/test/forge/019_5_0_WoodGlue.png
+019_5/test/forge/019_5_4_Ecoflex 00-50.png
+019_5/test/forge/019_5_4_Gelatine.png
+019_6/train/good/019_6_5.png
+019_6/train/good/019_6_6.png
+019_6/train/good/019_6_7.png
+019_6/train/good/019_6_8.png
+019_6/train/good/019_6_9.png
+019_6/train/forge/019_6_4_Latex.png
+019_6/train/forge/019_6_4_WoodGlue.png
+019_6/train/forge/019_6_9_Ecoflex 00-50.png
+019_6/train/forge/019_6_9_Gelatine.png
+019_6/train/forge/019_6_9_Latex.png
+019_6/train/forge/019_6_9_WoodGlue.png
+019_6/test/good/019_6_0.png
+019_6/test/good/019_6_1.png
+019_6/test/good/019_6_2.png
+019_6/test/good/019_6_3.png
+019_6/test/good/019_6_4.png
+019_6/test/forge/019_6_0_Ecoflex 00-50.png
+019_6/test/forge/019_6_0_Gelatine.png
+019_6/test/forge/019_6_0_Latex.png
+019_6/test/forge/019_6_0_WoodGlue.png
+019_6/test/forge/019_6_4_Ecoflex 00-50.png
+019_6/test/forge/019_6_4_Gelatine.png
+019_7/train/good/019_7_5.png
+019_7/train/good/019_7_6.png
+019_7/train/good/019_7_7.png
+019_7/train/good/019_7_8.png
+019_7/train/good/019_7_9.png
+019_7/train/forge/019_7_4_Latex.png
+019_7/train/forge/019_7_4_WoodGlue.png
+019_7/train/forge/019_7_9_Ecoflex 00-50.png
+019_7/train/forge/019_7_9_Gelatine.png
+019_7/train/forge/019_7_9_Latex.png
+019_7/train/forge/019_7_9_WoodGlue.png
+019_7/test/good/019_7_0.png
+019_7/test/good/019_7_1.png
+019_7/test/good/019_7_2.png
+019_7/test/good/019_7_3.png
+019_7/test/good/019_7_4.png
+019_7/test/forge/019_7_0_Ecoflex 00-50.png
+019_7/test/forge/019_7_0_Gelatine.png
+019_7/test/forge/019_7_0_Latex.png
+019_7/test/forge/019_7_0_WoodGlue.png
+019_7/test/forge/019_7_4_Ecoflex 00-50.png
+019_7/test/forge/019_7_4_Gelatine.png
+019_8/train/good/019_8_5.png
+019_8/train/good/019_8_6.png
+019_8/train/good/019_8_7.png
+019_8/train/good/019_8_8.png
+019_8/train/good/019_8_9.png
+019_8/train/forge/019_8_4_Latex.png
+019_8/train/forge/019_8_4_WoodGlue.png
+019_8/train/forge/019_8_9_Ecoflex 00-50.png
+019_8/train/forge/019_8_9_Gelatine.png
+019_8/train/forge/019_8_9_Latex.png
+019_8/train/forge/019_8_9_WoodGlue.png
+019_8/test/good/019_8_0.png
+019_8/test/good/019_8_1.png
+019_8/test/good/019_8_2.png
+019_8/test/good/019_8_3.png
+019_8/test/good/019_8_4.png
+019_8/test/forge/019_8_0_Ecoflex 00-50.png
+019_8/test/forge/019_8_0_Gelatine.png
+019_8/test/forge/019_8_0_Latex.png
+019_8/test/forge/019_8_0_WoodGlue.png
+019_8/test/forge/019_8_4_Ecoflex 00-50.png
+019_8/test/forge/019_8_4_Gelatine.png
+019_9/train/good/019_9_5.png
+019_9/train/good/019_9_6.png
+019_9/train/good/019_9_7.png
+019_9/train/good/019_9_8.png
+019_9/train/good/019_9_9.png
+019_9/train/forge/019_9_4_Latex.png
+019_9/train/forge/019_9_4_WoodGlue.png
+019_9/train/forge/019_9_9_Ecoflex 00-50.png
+019_9/train/forge/019_9_9_Gelatine.png
+019_9/train/forge/019_9_9_Latex.png
+019_9/train/forge/019_9_9_WoodGlue.png
+019_9/test/good/019_9_0.png
+019_9/test/good/019_9_1.png
+019_9/test/good/019_9_2.png
+019_9/test/good/019_9_3.png
+019_9/test/good/019_9_4.png
+019_9/test/forge/019_9_0_Ecoflex 00-50.png
+019_9/test/forge/019_9_0_Gelatine.png
+019_9/test/forge/019_9_0_Latex.png
+019_9/test/forge/019_9_0_WoodGlue.png
+019_9/test/forge/019_9_4_Ecoflex 00-50.png
+019_9/test/forge/019_9_4_Gelatine.png
+020_0/train/good/020_0_5.png
+020_0/train/good/020_0_6.png
+020_0/train/good/020_0_7.png
+020_0/train/good/020_0_8.png
+020_0/train/good/020_0_9.png
+020_0/train/forge/020_0_4_Liquid Ecoflex.png
+020_0/train/forge/020_0_4_RTV.png
+020_0/train/forge/020_0_4_WoodGlue.png
+020_0/train/forge/020_0_9_Ecoflex 00-50.png
+020_0/train/forge/020_0_9_Gelatine.png
+020_0/train/forge/020_0_9_Latex.png
+020_0/train/forge/020_0_9_Liquid Ecoflex.png
+020_0/train/forge/020_0_9_RTV.png
+020_0/train/forge/020_0_9_WoodGlue.png
+020_0/test/good/020_0_0.png
+020_0/test/good/020_0_1.png
+020_0/test/good/020_0_2.png
+020_0/test/good/020_0_3.png
+020_0/test/good/020_0_4.png
+020_0/test/forge/020_0_0_Ecoflex 00-50.png
+020_0/test/forge/020_0_0_Gelatine.png
+020_0/test/forge/020_0_0_Latex.png
+020_0/test/forge/020_0_0_Liquid Ecoflex.png
+020_0/test/forge/020_0_0_RTV.png
+020_0/test/forge/020_0_0_WoodGlue.png
+020_0/test/forge/020_0_4_Ecoflex 00-50.png
+020_0/test/forge/020_0_4_Gelatine.png
+020_0/test/forge/020_0_4_Latex.png
+020_1/train/good/020_1_5.png
+020_1/train/good/020_1_6.png
+020_1/train/good/020_1_7.png
+020_1/train/good/020_1_8.png
+020_1/train/good/020_1_9.png
+020_1/train/forge/020_1_4_Liquid Ecoflex.png
+020_1/train/forge/020_1_4_RTV.png
+020_1/train/forge/020_1_4_WoodGlue.png
+020_1/train/forge/020_1_9_Ecoflex 00-50.png
+020_1/train/forge/020_1_9_Gelatine.png
+020_1/train/forge/020_1_9_Latex.png
+020_1/train/forge/020_1_9_Liquid Ecoflex.png
+020_1/train/forge/020_1_9_RTV.png
+020_1/train/forge/020_1_9_WoodGlue.png
+020_1/test/good/020_1_0.png
+020_1/test/good/020_1_1.png
+020_1/test/good/020_1_2.png
+020_1/test/good/020_1_3.png
+020_1/test/good/020_1_4.png
+020_1/test/forge/020_1_0_Ecoflex 00-50.png
+020_1/test/forge/020_1_0_Gelatine.png
+020_1/test/forge/020_1_0_Latex.png
+020_1/test/forge/020_1_0_Liquid Ecoflex.png
+020_1/test/forge/020_1_0_RTV.png
+020_1/test/forge/020_1_0_WoodGlue.png
+020_1/test/forge/020_1_4_Ecoflex 00-50.png
+020_1/test/forge/020_1_4_Gelatine.png
+020_1/test/forge/020_1_4_Latex.png
+020_2/train/good/020_2_5.png
+020_2/train/good/020_2_6.png
+020_2/train/good/020_2_7.png
+020_2/train/good/020_2_8.png
+020_2/train/good/020_2_9.png
+020_2/train/forge/020_2_4_Liquid Ecoflex.png
+020_2/train/forge/020_2_4_RTV.png
+020_2/train/forge/020_2_4_WoodGlue.png
+020_2/train/forge/020_2_9_Ecoflex 00-50.png
+020_2/train/forge/020_2_9_Gelatine.png
+020_2/train/forge/020_2_9_Latex.png
+020_2/train/forge/020_2_9_Liquid Ecoflex.png
+020_2/train/forge/020_2_9_RTV.png
+020_2/train/forge/020_2_9_WoodGlue.png
+020_2/test/good/020_2_0.png
+020_2/test/good/020_2_1.png
+020_2/test/good/020_2_2.png
+020_2/test/good/020_2_3.png
+020_2/test/good/020_2_4.png
+020_2/test/forge/020_2_0_Ecoflex 00-50.png
+020_2/test/forge/020_2_0_Gelatine.png
+020_2/test/forge/020_2_0_Latex.png
+020_2/test/forge/020_2_0_Liquid Ecoflex.png
+020_2/test/forge/020_2_0_RTV.png
+020_2/test/forge/020_2_0_WoodGlue.png
+020_2/test/forge/020_2_4_Ecoflex 00-50.png
+020_2/test/forge/020_2_4_Gelatine.png
+020_2/test/forge/020_2_4_Latex.png
+020_3/train/good/020_3_5.png
+020_3/train/good/020_3_6.png
+020_3/train/good/020_3_7.png
+020_3/train/good/020_3_8.png
+020_3/train/good/020_3_9.png
+020_3/train/forge/020_3_4_Liquid Ecoflex.png
+020_3/train/forge/020_3_4_RTV.png
+020_3/train/forge/020_3_4_WoodGlue.png
+020_3/train/forge/020_3_9_Ecoflex 00-50.png
+020_3/train/forge/020_3_9_Gelatine.png
+020_3/train/forge/020_3_9_Latex.png
+020_3/train/forge/020_3_9_Liquid Ecoflex.png
+020_3/train/forge/020_3_9_RTV.png
+020_3/train/forge/020_3_9_WoodGlue.png
+020_3/test/good/020_3_0.png
+020_3/test/good/020_3_1.png
+020_3/test/good/020_3_2.png
+020_3/test/good/020_3_3.png
+020_3/test/good/020_3_4.png
+020_3/test/forge/020_3_0_Ecoflex 00-50.png
+020_3/test/forge/020_3_0_Gelatine.png
+020_3/test/forge/020_3_0_Latex.png
+020_3/test/forge/020_3_0_Liquid Ecoflex.png
+020_3/test/forge/020_3_0_RTV.png
+020_3/test/forge/020_3_0_WoodGlue.png
+020_3/test/forge/020_3_4_Ecoflex 00-50.png
+020_3/test/forge/020_3_4_Gelatine.png
+020_3/test/forge/020_3_4_Latex.png
+020_4/train/good/020_4_5.png
+020_4/train/good/020_4_6.png
+020_4/train/good/020_4_7.png
+020_4/train/good/020_4_8.png
+020_4/train/good/020_4_9.png
+020_4/train/forge/020_4_4_Liquid Ecoflex.png
+020_4/train/forge/020_4_4_RTV.png
+020_4/train/forge/020_4_4_WoodGlue.png
+020_4/train/forge/020_4_9_Ecoflex 00-50.png
+020_4/train/forge/020_4_9_Gelatine.png
+020_4/train/forge/020_4_9_Latex.png
+020_4/train/forge/020_4_9_Liquid Ecoflex.png
+020_4/train/forge/020_4_9_RTV.png
+020_4/train/forge/020_4_9_WoodGlue.png
+020_4/test/good/020_4_0.png
+020_4/test/good/020_4_1.png
+020_4/test/good/020_4_2.png
+020_4/test/good/020_4_3.png
+020_4/test/good/020_4_4.png
+020_4/test/forge/020_4_0_Ecoflex 00-50.png
+020_4/test/forge/020_4_0_Gelatine.png
+020_4/test/forge/020_4_0_Latex.png
+020_4/test/forge/020_4_0_Liquid Ecoflex.png
+020_4/test/forge/020_4_0_RTV.png
+020_4/test/forge/020_4_0_WoodGlue.png
+020_4/test/forge/020_4_4_Ecoflex 00-50.png
+020_4/test/forge/020_4_4_Gelatine.png
+020_4/test/forge/020_4_4_Latex.png
+020_5/train/good/020_5_5.png
+020_5/train/good/020_5_6.png
+020_5/train/good/020_5_7.png
+020_5/train/good/020_5_8.png
+020_5/train/good/020_5_9.png
+020_5/train/forge/020_5_4_Liquid Ecoflex.png
+020_5/train/forge/020_5_4_RTV.png
+020_5/train/forge/020_5_4_WoodGlue.png
+020_5/train/forge/020_5_9_Ecoflex 00-50.png
+020_5/train/forge/020_5_9_Gelatine.png
+020_5/train/forge/020_5_9_Latex.png
+020_5/train/forge/020_5_9_Liquid Ecoflex.png
+020_5/train/forge/020_5_9_RTV.png
+020_5/train/forge/020_5_9_WoodGlue.png
+020_5/test/good/020_5_0.png
+020_5/test/good/020_5_1.png
+020_5/test/good/020_5_2.png
+020_5/test/good/020_5_3.png
+020_5/test/good/020_5_4.png
+020_5/test/forge/020_5_0_Ecoflex 00-50.png
+020_5/test/forge/020_5_0_Gelatine.png
+020_5/test/forge/020_5_0_Latex.png
+020_5/test/forge/020_5_0_Liquid Ecoflex.png
+020_5/test/forge/020_5_0_RTV.png
+020_5/test/forge/020_5_0_WoodGlue.png
+020_5/test/forge/020_5_4_Ecoflex 00-50.png
+020_5/test/forge/020_5_4_Gelatine.png
+020_5/test/forge/020_5_4_Latex.png
+020_6/train/good/020_6_5.png
+020_6/train/good/020_6_6.png
+020_6/train/good/020_6_7.png
+020_6/train/good/020_6_8.png
+020_6/train/good/020_6_9.png
+020_6/train/forge/020_6_4_Liquid Ecoflex.png
+020_6/train/forge/020_6_4_RTV.png
+020_6/train/forge/020_6_4_WoodGlue.png
+020_6/train/forge/020_6_9_Ecoflex 00-50.png
+020_6/train/forge/020_6_9_Gelatine.png
+020_6/train/forge/020_6_9_Latex.png
+020_6/train/forge/020_6_9_Liquid Ecoflex.png
+020_6/train/forge/020_6_9_RTV.png
+020_6/train/forge/020_6_9_WoodGlue.png
+020_6/test/good/020_6_0.png
+020_6/test/good/020_6_1.png
+020_6/test/good/020_6_2.png
+020_6/test/good/020_6_3.png
+020_6/test/good/020_6_4.png
+020_6/test/forge/020_6_0_Ecoflex 00-50.png
+020_6/test/forge/020_6_0_Gelatine.png
+020_6/test/forge/020_6_0_Latex.png
+020_6/test/forge/020_6_0_Liquid Ecoflex.png
+020_6/test/forge/020_6_0_RTV.png
+020_6/test/forge/020_6_0_WoodGlue.png
+020_6/test/forge/020_6_4_Ecoflex 00-50.png
+020_6/test/forge/020_6_4_Gelatine.png
+020_6/test/forge/020_6_4_Latex.png
+020_7/train/good/020_7_5.png
+020_7/train/good/020_7_6.png
+020_7/train/good/020_7_7.png
+020_7/train/good/020_7_8.png
+020_7/train/good/020_7_9.png
+020_7/train/forge/020_7_4_Liquid Ecoflex.png
+020_7/train/forge/020_7_4_RTV.png
+020_7/train/forge/020_7_4_WoodGlue.png
+020_7/train/forge/020_7_9_Ecoflex 00-50.png
+020_7/train/forge/020_7_9_Gelatine.png
+020_7/train/forge/020_7_9_Latex.png
+020_7/train/forge/020_7_9_Liquid Ecoflex.png
+020_7/train/forge/020_7_9_RTV.png
+020_7/train/forge/020_7_9_WoodGlue.png
+020_7/test/good/020_7_0.png
+020_7/test/good/020_7_1.png
+020_7/test/good/020_7_2.png
+020_7/test/good/020_7_3.png
+020_7/test/good/020_7_4.png
+020_7/test/forge/020_7_0_Ecoflex 00-50.png
+020_7/test/forge/020_7_0_Gelatine.png
+020_7/test/forge/020_7_0_Latex.png
+020_7/test/forge/020_7_0_Liquid Ecoflex.png
+020_7/test/forge/020_7_0_RTV.png
+020_7/test/forge/020_7_0_WoodGlue.png
+020_7/test/forge/020_7_4_Ecoflex 00-50.png
+020_7/test/forge/020_7_4_Gelatine.png
+020_7/test/forge/020_7_4_Latex.png
+020_8/train/good/020_8_5.png
+020_8/train/good/020_8_6.png
+020_8/train/good/020_8_7.png
+020_8/train/good/020_8_8.png
+020_8/train/good/020_8_9.png
+020_8/train/forge/020_8_4_Liquid Ecoflex.png
+020_8/train/forge/020_8_4_RTV.png
+020_8/train/forge/020_8_4_WoodGlue.png
+020_8/train/forge/020_8_9_Ecoflex 00-50.png
+020_8/train/forge/020_8_9_Gelatine.png
+020_8/train/forge/020_8_9_Latex.png
+020_8/train/forge/020_8_9_Liquid Ecoflex.png
+020_8/train/forge/020_8_9_RTV.png
+020_8/train/forge/020_8_9_WoodGlue.png
+020_8/test/good/020_8_0.png
+020_8/test/good/020_8_1.png
+020_8/test/good/020_8_2.png
+020_8/test/good/020_8_3.png
+020_8/test/good/020_8_4.png
+020_8/test/forge/020_8_0_Ecoflex 00-50.png
+020_8/test/forge/020_8_0_Gelatine.png
+020_8/test/forge/020_8_0_Latex.png
+020_8/test/forge/020_8_0_Liquid Ecoflex.png
+020_8/test/forge/020_8_0_RTV.png
+020_8/test/forge/020_8_0_WoodGlue.png
+020_8/test/forge/020_8_4_Ecoflex 00-50.png
+020_8/test/forge/020_8_4_Gelatine.png
+020_8/test/forge/020_8_4_Latex.png
+020_9/train/good/020_9_5.png
+020_9/train/good/020_9_6.png
+020_9/train/good/020_9_7.png
+020_9/train/good/020_9_8.png
+020_9/train/good/020_9_9.png
+020_9/train/forge/020_9_4_Liquid Ecoflex.png
+020_9/train/forge/020_9_4_RTV.png
+020_9/train/forge/020_9_4_WoodGlue.png
+020_9/train/forge/020_9_9_Ecoflex 00-50.png
+020_9/train/forge/020_9_9_Gelatine.png
+020_9/train/forge/020_9_9_Latex.png
+020_9/train/forge/020_9_9_Liquid Ecoflex.png
+020_9/train/forge/020_9_9_RTV.png
+020_9/train/forge/020_9_9_WoodGlue.png
+020_9/test/good/020_9_0.png
+020_9/test/good/020_9_1.png
+020_9/test/good/020_9_2.png
+020_9/test/good/020_9_3.png
+020_9/test/good/020_9_4.png
+020_9/test/forge/020_9_0_Ecoflex 00-50.png
+020_9/test/forge/020_9_0_Gelatine.png
+020_9/test/forge/020_9_0_Latex.png
+020_9/test/forge/020_9_0_Liquid Ecoflex.png
+020_9/test/forge/020_9_0_RTV.png
+020_9/test/forge/020_9_0_WoodGlue.png
+020_9/test/forge/020_9_4_Ecoflex 00-50.png
+020_9/test/forge/020_9_4_Gelatine.png
+020_9/test/forge/020_9_4_Latex.png
