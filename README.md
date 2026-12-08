@@ -1,6 +1,6 @@
 # PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification
 
-Official implementation of PLAID.
+Official implementation of PLAID ([arXiv:2612.08487](https://arxiv.org/abs/2612.08487)).
 
 PLAID is training-free. For every enrolled identity it uses a frozen pre-trained network to extract patch embeddings from a few genuine and a few forgery support images. It then fits a Gaussian per class at every patch position and derives a regularized LDA hyperplane per position. A query image is scored by averaging the per-patch forgery probabilities.
 
@@ -91,7 +91,7 @@ This code is released under [CC BY-NC 4.0](LICENSE) for non-commercial use only.
 @article{lu2026plaid,
   title   = {PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification},
   author  = {Lu, Wanglong and Wang, Jikai and Zheng, Jingjing and Gong, Minglun and Rezaeipourfarsangi, Sima and de Melo, Vin{\'i}cius Veloso and Shoeleh, Farzaneh and Tricco, Terrence and Zhao, Hanli and Jiang, Xianta},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.08487},
   year    = {2026}
 }
 ```
